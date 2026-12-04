@@ -11,4 +11,5 @@ basic processes at a company. This repo is tscircuit's handbook!
 - [Preparing for Design Review](./guides/preparing-for-design-review.md)
 - Product Proposal Worksheet · [Fillable PDF](./guides/product-proposal.pdf) · [Markdown template](./guides/product-proposal.md)
 - [Full Product Proposals](./guides/product-proposals/) · [Guidelines and example](./guides/product-proposals/Product-Proposals.pdf) · [CH-NEMA17 sample](./guides/product-proposals/CH-NEMA17.pdf) · [TSX source and templates](./guides/product-proposals/source/)
+- [Standard Process for Graphics Debugging](./guides/graphics-debugging.md)
 - [Receiving Contributor Sponsorships on Open Collective](./guides/receiving-contributor-sponsorships.md)
