@@ -1,0 +1,9 @@
+/source/node_modules/
+/source/.tscircuit/
+/source/.tscircuit-build-history/
+/source/.venv/
+/source/dist/assets/
+/source/*.pdf
+/source/generated/refreshed-quote.json
+__pycache__/
+.DS_Store

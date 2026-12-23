@@ -1,0 +1,410 @@
+@page {
+  size: letter;
+  margin: 0;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: white;
+  color: black;
+  font:
+    10pt/1.18 Arial,
+    Helvetica,
+    sans-serif;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+.sheet {
+  width: 612pt;
+  height: 792pt;
+  padding: 24pt 39pt 32pt;
+  position: relative;
+  break-after: page;
+  background: white;
+}
+.sheet:last-child {
+  break-after: auto;
+}
+main {
+  display: flow-root;
+}
+header,
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+}
+header {
+  height: 32pt;
+  padding-bottom: 4pt;
+  border-bottom: 1.65pt solid black;
+  margin-bottom: 8pt;
+}
+#page-1 header,
+#authoring header {
+  margin-bottom: 0;
+}
+.mark svg {
+  width: 87pt;
+  display: block;
+  height: auto;
+  margin: 0 0 2pt;
+}
+.part {
+  text-align: right;
+  font:
+    700 13.5pt/1.1 Arial,
+    sans-serif;
+  letter-spacing: 0.02em;
+}
+.part div {
+  font-size: 7.6pt;
+  font-weight: 400;
+  text-transform: uppercase;
+  margin-top: 2pt;
+}
+footer {
+  border-top: 1.2pt solid #000;
+  position: absolute;
+  bottom: 18pt;
+  left: 39pt;
+  right: 39pt;
+  height: 15pt;
+  font:
+    8pt/1.1 Arial,
+    sans-serif;
+}
+footer span {
+  font-weight: bold;
+}
+footer a {
+  text-decoration: none;
+}
+a {
+  color: #000;
+  text-decoration: underline;
+  text-decoration-thickness: 0.42pt;
+  text-underline-offset: 1pt;
+}
+h1,
+h2,
+h3,
+p,
+figure,
+ul,
+ol,
+pre {
+  margin: 0;
+}
+h1 {
+  border-bottom: 1.4pt solid #000;
+  margin: 0 0 7pt;
+  padding: 4pt 0 3pt;
+  text-align: center;
+  font:
+    700 15.5pt/1.15 Arial,
+    Helvetica,
+    sans-serif;
+}
+h2 {
+  font:
+    700 12pt/1.12 Arial,
+    sans-serif;
+  margin: 0 0 4.6pt;
+}
+h2 span {
+  margin-right: 5.66pt;
+}
+h3 {
+  font-size: 10pt;
+  margin: 5pt 0 3pt;
+}
+article + article,
+.columns + article {
+  margin-top: 9pt;
+}
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18pt;
+  align-items: start;
+}
+.group {
+  min-width: 0;
+}
+p {
+  margin: 0 0 5.5pt;
+}
+p:last-child {
+  margin-bottom: 0;
+}
+p.note,
+.sources {
+  font-size: 8.55pt;
+  line-height: 1.19;
+}
+.sources {
+  line-height: 1.4;
+}
+.sources a {
+  white-space: nowrap;
+}
+ul,
+ol {
+  padding-left: 14pt;
+}
+li {
+  padding: 0 0 0 1pt;
+  margin-bottom: 2.8pt;
+  break-inside: avoid;
+}
+ul li::marker {
+  font-size: 8pt;
+}
+code,
+pre {
+  font:
+    8.65pt/1.27 Menlo,
+    "Courier New",
+    monospace;
+  color: #000;
+}
+pre {
+  font-size: 8.25pt;
+  white-space: pre-wrap;
+  margin: 3pt 0 5pt;
+}
+.tab {
+  margin-bottom: 6pt;
+}
+.tab:last-child {
+  margin-bottom: 0;
+}
+table {
+  border: 0.7pt solid #000;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font:
+    8.8pt/1.13 Arial,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+caption,
+figcaption {
+  font:
+    700 9.5pt/1.18 Arial,
+    Helvetica,
+    sans-serif;
+  text-align: center;
+}
+caption {
+  padding: 0 0 3.2pt;
+}
+th,
+td {
+  padding: 2.4pt 3.5pt;
+  border: 0.48pt solid #333;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+th {
+  background: #dedede;
+  font-size: 8.1pt;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  text-align: left;
+}
+td.num {
+  text-align: right;
+}
+.conditions td {
+  font-size: 8.35pt;
+  background: white;
+  text-align: left;
+  padding: 2.4pt 3pt;
+}
+.footnote {
+  font:
+    8.2pt/1.14 Arial,
+    sans-serif;
+  margin: 3pt 0 0;
+}
+figure svg,
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+figure img {
+  filter: grayscale(1) contrast(1.025);
+}
+figure {
+  margin: 0 auto 5pt;
+  text-align: center;
+}
+figcaption {
+  margin-top: 3pt;
+}
+#page-1 .tab {
+  margin-top: 8pt;
+}
+#page-1 .columns {
+  gap: 20pt;
+}
+#page-1 .group p {
+  margin-bottom: 6pt;
+}
+#page-1 .group li {
+  margin-bottom: 3.3pt;
+}
+#page-1 .conditions td {
+  font-size: 8pt;
+}
+#page-1 .note {
+  text-align: center;
+}
+[data-name="system"] svg {
+  width: 98%;
+}
+[data-name="pinout"] svg {
+  width: 78%;
+}
+[data-name="terminals"] th:nth-child(2),
+[data-name="terminals"] td:nth-child(2) {
+  text-align: center;
+}
+[data-name="ratings"] th:nth-child(n + 3),
+[data-name="ratings"] tbody td:nth-child(n + 3) {
+  text-align: center;
+}
+[data-name="phase"] svg {
+  width: 98%;
+}
+[data-name="exploded"] img {
+  width: 186pt;
+}
+[data-name="fitted"] img {
+  width: 156pt;
+  margin-top: -6pt;
+  margin-bottom: -7pt;
+}
+[data-name="section"] svg {
+  width: 185pt;
+}
+[data-name="assembly"] {
+  font-size: 9.4pt;
+}
+[data-name="assembly"] li {
+  margin-bottom: 5pt;
+}
+[data-name="parts"] table {
+  font-size: 8.45pt;
+}
+[data-name="parts"] td {
+  padding: 4.05pt 3.1pt;
+}
+[data-name="parts"] th:nth-child(n + 5),
+[data-name="pricing"] th:last-child {
+  text-align: right;
+}
+[data-name="parts"] tbody tr:last-child,
+[data-name="pricing"] tbody tr:nth-child(4),
+[data-name="pricing"] tbody tr:nth-child(7) {
+  font-weight: bold;
+  border-top: 1.1pt solid #000;
+}
+[data-name="pricing"] table {
+  font-size: 8.45pt;
+}
+#page-6 table {
+  font-size: 9pt;
+}
+#page-6 p.body {
+  font-size: 9.55pt;
+}
+#authoring p {
+  font-size: 9.5pt;
+}
+#authoring table {
+  font-size: 8.65pt;
+}
+#authoring tbody td {
+  padding-block: 2.1pt;
+}
+#authoring td:nth-child(2) a {
+  text-decoration: none;
+}
+#authoring td:nth-child(2) a:hover {
+  text-decoration: underline;
+}
+#authoring main > article {
+  margin-top: 8pt;
+}
+#page-2 th,
+#page-2 td {
+  padding-block: 1.6pt;
+}
+[data-name="mechanical"] > .columns + p {
+  margin-top: 6pt;
+}
+[data-name="assembly"] > .columns + p {
+  margin-top: 5pt;
+}
+[data-name="mechanical"] table tbody td:last-child {
+  text-align: left;
+}
+[data-name="tradeoffs"] table {
+  font-size: 9pt;
+}
+[data-name="tradeoffs"] td {
+  padding-block: 4pt;
+}
+[data-name="tradeoffs"] {
+  margin-top: 13pt;
+}
+[data-name="operation"] figure {
+  margin: 9pt 0 12pt;
+}
+[data-name="operation"] pre {
+  font-size: 9.2pt;
+  margin: 10pt auto;
+  text-align: center;
+}
+.part-id {
+  color: #000;
+  text-decoration: underline;
+  text-underline-offset: 1.25pt;
+  white-space: nowrap;
+}
+[data-name="parts"] th {
+  font-size: 7.95pt;
+}
+[data-name="parts"] tbody td:nth-child(3) {
+  white-space: nowrap;
+}
+#page-6 article + article {
+  margin-top: 13pt;
+}
+#page-6 [data-name="bringup"] p {
+  font-size: 10pt;
+}
+[data-name="verification"] td {
+  vertical-align: top;
+  padding: 4.4pt;
+}
+[data-name="pricing"] td {
+  padding-block: 2.95pt;
+}
+@media screen {
+  body {
+    background: #ccc;
+    padding: 14pt;
+  }
+  .sheet {
+    margin: 0 auto 16pt;
+  }
+}

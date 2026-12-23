@@ -1,0 +1,1840 @@
+{
+  "currency": "USD",
+  "priceTableVersion": "2026-12-22",
+  "order": {
+    "quantity": 100,
+    "assembledQuantity": 100,
+    "assembly": "standard",
+    "surfaceFinish": "hasl_lead_free",
+    "carrier": "dhl"
+  },
+  "features": {
+    "widthMm": 42.3,
+    "heightMm": 42.32,
+    "numLayers": 4,
+    "thicknessMm": 1.6,
+    "material": "fr4",
+    "stiffenerCount": 0,
+    "viaCount": 127,
+    "smallestVia": {
+      "holeDiameterMm": 0.3,
+      "padDiameterMm": 0.5
+    },
+    "viaSizes": [
+      {
+        "holeDiameterMm": 0.3,
+        "padDiameterMm": 0.5
+      },
+      {
+        "holeDiameterMm": 0.3,
+        "padDiameterMm": 0.6
+      },
+      {
+        "holeDiameterMm": 0.4,
+        "padDiameterMm": 0.8
+      }
+    ],
+    "holeCount": 143,
+    "minTraceWidthMm": 0.15,
+    "sidesWithComponents": [
+      "top"
+    ],
+    "smtJointsPerBoard": 216
+  },
+  "destination": {
+    "country": "US",
+    "importTaxRate": 0.35,
+    "salesTaxRate": 0.08625,
+    "isDefaultSalesTaxRate": true,
+    "note": "Shipping and taxes assume delivery to the United States with duties paid: 35% import duties and 8.625% sales tax (the rate on tscircuit's orders; it depends on the delivery address). Other destinations are not modelled."
+  },
+  "summary": {
+    "rows": [
+      {
+        "key": "fabrication",
+        "label": "PCB fabrication, 100 boards",
+        "total": 53.4,
+        "lowTotal": 48.7,
+        "highTotal": 60.46,
+        "perBoard": 0.53,
+        "perBoardUnit": "pcb"
+      },
+      {
+        "key": "assembly",
+        "label": "Assembly, Standard PCBA",
+        "total": 110.59,
+        "lowTotal": 110.59,
+        "highTotal": 110.59,
+        "perBoard": 1.11,
+        "perBoardUnit": "assembled_board",
+        "note": "Economic PCBA is not available: Economic PCBA is offered up to 50 assembled boards, not 100"
+      },
+      {
+        "key": "parts",
+        "label": "Parts",
+        "total": 157.93,
+        "lowTotal": 140.61,
+        "highTotal": 173.73,
+        "perBoard": 1.58,
+        "perBoardUnit": "assembled_board",
+        "note": "Parts for 100 boards (27 unique)"
+      },
+      {
+        "key": "shipping",
+        "label": "Est. freight only, DHL Express (DDP) 4.911kg",
+        "total": 78.73,
+        "lowTotal": 55.11,
+        "highTotal": 110.22,
+        "perBoard": 0.79,
+        "perBoardUnit": "assembled_board",
+        "note": "Duties, fees and taxes are listed separately. Confirm freight at checkout."
+      },
+      {
+        "key": "import_taxes",
+        "label": "Import duties and taxes (35% of merchandise)",
+        "total": 112.67,
+        "lowTotal": 104.96,
+        "highTotal": 120.67,
+        "perBoard": 1.13,
+        "perBoardUnit": "assembled_board"
+      },
+      {
+        "key": "disbursement_fee",
+        "label": "Duty and tax disbursement fee",
+        "total": 7.52,
+        "lowTotal": 7.52,
+        "highTotal": 7.52,
+        "perBoard": 0.08,
+        "perBoardUnit": "assembled_board"
+      },
+      {
+        "key": "sales_tax",
+        "label": "Sales tax (8.625% of merchandise)",
+        "total": 27.77,
+        "lowTotal": 25.87,
+        "highTotal": 29.74,
+        "perBoard": 0.28,
+        "perBoardUnit": "assembled_board"
+      }
+    ],
+    "grandTotal": {
+      "key": "grand_total",
+      "label": "Grand total",
+      "total": 548.61,
+      "lowTotal": 493.36,
+      "highTotal": 612.93,
+      "perBoard": 5.49,
+      "perBoardUnit": "assembled_board"
+    }
+  },
+  "fabricationLineItems": [
+    {
+      "category": "fabrication",
+      "key": "pcb_base",
+      "label": "4-layer FR4, 100 pcs, engineering fee + 0.179 m²",
+      "cost": 47.05,
+      "lowCost": 42.35,
+      "highCost": 54.11,
+      "confidence": "quoted",
+      "note": "Fitted to one quote (144.5x82mm, 5 pcs)"
+    },
+    {
+      "category": "fabrication",
+      "key": "lead_free_hasl",
+      "label": "Lead-free HASL",
+      "cost": 5.3,
+      "lowCost": 5.3,
+      "highCost": 5.3,
+      "confidence": "quoted"
+    },
+    {
+      "category": "fabrication",
+      "key": "confirm_production_file",
+      "label": "Confirm production file",
+      "cost": 1.05,
+      "lowCost": 1.05,
+      "highCost": 1.05,
+      "confidence": "quoted"
+    }
+  ],
+  "fabricationTotal": 53.4,
+  "fabricationPerBoard": 0.53,
+  "additionalFees": [],
+  "additionalFeesTotal": 0,
+  "assemblyOptions": [
+    {
+      "assembly": "economic",
+      "unavailableReasons": [
+        "Economic PCBA is offered up to 50 assembled boards, not 100"
+      ],
+      "lineItems": [],
+      "total": 0,
+      "lowTotal": 0,
+      "highTotal": 0,
+      "perBoard": 0,
+      "warnings": []
+    },
+    {
+      "assembly": "standard",
+      "unavailableReasons": [],
+      "lineItems": [
+        {
+          "category": "assembly",
+          "key": "setup",
+          "label": "Setup fee (one side)",
+          "cost": 25.56,
+          "lowCost": 25.56,
+          "highCost": 25.56,
+          "confidence": "published"
+        },
+        {
+          "category": "assembly",
+          "key": "stencil",
+          "label": "Stencil",
+          "cost": 8.21,
+          "lowCost": 8.21,
+          "highCost": 8.21,
+          "confidence": "published"
+        },
+        {
+          "category": "assembly",
+          "key": "feeder_loading",
+          "label": "Parts loading (27 unique parts)",
+          "cost": 41.31,
+          "lowCost": 41.31,
+          "highCost": 41.31,
+          "confidence": "published"
+        },
+        {
+          "category": "assembly",
+          "key": "packaging",
+          "label": "Packaging",
+          "cost": 0.5,
+          "lowCost": 0.5,
+          "highCost": 0.5,
+          "confidence": "published"
+        },
+        {
+          "category": "assembly",
+          "key": "smt_placement",
+          "label": "SMT placement (21600 joints)",
+          "cost": 34.56,
+          "lowCost": 34.56,
+          "highCost": 34.56,
+          "confidence": "published"
+        },
+        {
+          "category": "assembly",
+          "key": "confirm_parts_placement",
+          "label": "Confirm parts placement",
+          "cost": 0.45,
+          "lowCost": 0.45,
+          "highCost": 0.45,
+          "confidence": "published"
+        },
+        {
+          "category": "components",
+          "key": "components",
+          "label": "Parts for 100 boards (27 unique)",
+          "cost": 157.93,
+          "lowCost": 140.61,
+          "highCost": 173.73,
+          "confidence": "calibrated",
+          "note": "Estimated spares for 16 of 27 part types"
+        }
+      ],
+      "total": 268.52,
+      "lowTotal": 251.2,
+      "highTotal": 284.32,
+      "perBoard": 2.69,
+      "warnings": []
+    }
+  ],
+  "assemblyTotal": 268.52,
+  "lineItems": [
+    {
+      "category": "fabrication",
+      "key": "pcb_base",
+      "label": "4-layer FR4, 100 pcs, engineering fee + 0.179 m²",
+      "cost": 47.05,
+      "lowCost": 42.35,
+      "highCost": 54.11,
+      "confidence": "quoted",
+      "note": "Fitted to one quote (144.5x82mm, 5 pcs)"
+    },
+    {
+      "category": "fabrication",
+      "key": "lead_free_hasl",
+      "label": "Lead-free HASL",
+      "cost": 5.3,
+      "lowCost": 5.3,
+      "highCost": 5.3,
+      "confidence": "quoted"
+    },
+    {
+      "category": "fabrication",
+      "key": "confirm_production_file",
+      "label": "Confirm production file",
+      "cost": 1.05,
+      "lowCost": 1.05,
+      "highCost": 1.05,
+      "confidence": "quoted"
+    },
+    {
+      "category": "assembly",
+      "key": "setup",
+      "label": "Setup fee (one side)",
+      "cost": 25.56,
+      "lowCost": 25.56,
+      "highCost": 25.56,
+      "confidence": "published"
+    },
+    {
+      "category": "assembly",
+      "key": "stencil",
+      "label": "Stencil",
+      "cost": 8.21,
+      "lowCost": 8.21,
+      "highCost": 8.21,
+      "confidence": "published"
+    },
+    {
+      "category": "assembly",
+      "key": "feeder_loading",
+      "label": "Parts loading (27 unique parts)",
+      "cost": 41.31,
+      "lowCost": 41.31,
+      "highCost": 41.31,
+      "confidence": "published"
+    },
+    {
+      "category": "assembly",
+      "key": "packaging",
+      "label": "Packaging",
+      "cost": 0.5,
+      "lowCost": 0.5,
+      "highCost": 0.5,
+      "confidence": "published"
+    },
+    {
+      "category": "assembly",
+      "key": "smt_placement",
+      "label": "SMT placement (21600 joints)",
+      "cost": 34.56,
+      "lowCost": 34.56,
+      "highCost": 34.56,
+      "confidence": "published"
+    },
+    {
+      "category": "assembly",
+      "key": "confirm_parts_placement",
+      "label": "Confirm parts placement",
+      "cost": 0.45,
+      "lowCost": 0.45,
+      "highCost": 0.45,
+      "confidence": "published"
+    },
+    {
+      "category": "components",
+      "key": "components",
+      "label": "Parts for 100 boards (27 unique)",
+      "cost": 157.93,
+      "lowCost": 140.61,
+      "highCost": 173.73,
+      "confidence": "calibrated",
+      "note": "Estimated spares for 16 of 27 part types"
+    }
+  ],
+  "bom": [
+    {
+      "designators": [
+        "U1"
+      ],
+      "quantity": 1,
+      "comment": "CH32X035G8R6",
+      "requestedJlcPartNumber": "C49118551",
+      "part": {
+        "lcsc": "C49118551",
+        "mfr": "CH32X035G8R6",
+        "package": "QSOP28",
+        "category": "Embedded Processors & Controllers",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.5389,
+        "stock": 667,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.5389
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 0.4331
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.381
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.3289
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.2963
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.28
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 28,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_VDD1",
+        "C_RST",
+        "C_VREF_A",
+        "C_VREF_B",
+        "C_VBUS_SENSE",
+        "C_NTC"
+      ],
+      "quantity": 6,
+      "comment": "100n",
+      "requestedJlcPartNumber": "C1525",
+      "part": {
+        "lcsc": "C1525",
+        "mfr": "CL05B104KO5NNNC",
+        "package": "0402",
+        "category": "Capacitors",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0033,
+        "stock": 26925656,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0033
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0026
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0022
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.002
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0018
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0018
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_VDD2",
+        "C_DRV_3V3"
+      ],
+      "quantity": 2,
+      "comment": "1u",
+      "requestedJlcPartNumber": "C52923",
+      "part": {
+        "lcsc": "C52923",
+        "mfr": "CL05A105KA5NQNC",
+        "package": "0402",
+        "category": "Capacitors",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0042,
+        "stock": 10467016,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0042
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0033
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0029
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0025
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0024
+          },
+          {
+            "fromQuantity": 100000,
+            "unitPrice": 0.0023
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_BOOT",
+        "R_ADC_A",
+        "R_ADC_B"
+      ],
+      "quantity": 3,
+      "comment": "1k",
+      "requestedJlcPartNumber": "C11702",
+      "part": {
+        "lcsc": "C11702",
+        "mfr": "0402WGF1001TCE",
+        "package": "0402",
+        "category": "Resistors",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.001,
+        "stock": 20449333,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.001
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0008
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0007
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0006
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0005
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0005
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "SW_BOOT"
+      ],
+      "quantity": 1,
+      "comment": "TS-1187A-B-A-B",
+      "requestedJlcPartNumber": "C318884",
+      "part": {
+        "lcsc": "C318884",
+        "mfr": "TS-1187A-B-A-B",
+        "package": "SMD-4P,5.1x5.1mm",
+        "category": "Switches",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0196,
+        "stock": 629193,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0196
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.0149
+          },
+          {
+            "fromQuantity": 600,
+            "unitPrice": 0.0128
+          },
+          {
+            "fromQuantity": 4000,
+            "unitPrice": 0.011
+          },
+          {
+            "fromQuantity": 8000,
+            "unitPrice": 0.0104
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.01
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 4,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_DP_PD",
+        "R_VBUS_TOP"
+      ],
+      "quantity": 2,
+      "comment": "100k",
+      "requestedJlcPartNumber": "C25741",
+      "part": {
+        "lcsc": "C25741",
+        "mfr": "0402WGF1003TCE",
+        "package": "0402",
+        "category": "Resistors",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0009,
+        "stock": 11405899,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0009
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0007
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0006
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0006
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0005
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0005
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "J_USB",
+        "J_MOTOR_USB"
+      ],
+      "quantity": 2,
+      "comment": "TYPE-C 16PIN 2MD(073)",
+      "requestedJlcPartNumber": "C2765186",
+      "part": {
+        "lcsc": "C2765186",
+        "mfr": "TYPE-C 16PIN 2MD(073)",
+        "package": "SMD",
+        "category": "Connectors",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.075,
+        "stock": 1097147,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.075
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.0604
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.051
+          },
+          {
+            "fromQuantity": 2000,
+            "unitPrice": 0.0448
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0427
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0412
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 12,
+        "throughHole": 4
+      }
+    },
+    {
+      "designators": [
+        "R_CC1",
+        "R_CC2",
+        "R_PD_CC1",
+        "R_PD_CC2",
+        "R_ENC_SDA",
+        "R_ENC_SCL"
+      ],
+      "quantity": 6,
+      "comment": "5.1k",
+      "requestedJlcPartNumber": "C25905",
+      "part": {
+        "lcsc": "C25905",
+        "mfr": "0402WGF5101TCE",
+        "package": "0402",
+        "category": "Resistors",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0008,
+        "stock": 8840924,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0008
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0006
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0005
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0005
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0004
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0004
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "D_STATUS"
+      ],
+      "quantity": 1,
+      "comment": "NH-B1515RGBA-GF",
+      "requestedJlcPartNumber": "C52212029",
+      "part": {
+        "lcsc": "C52212029",
+        "mfr": "NH-B1515RGBA-GF",
+        "package": "SMD-4P,1.6x1.5mm",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0044,
+        "stock": 100857,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0044
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0034
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0029
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0026
+          },
+          {
+            "fromQuantity": 36000,
+            "unitPrice": 0.0023
+          },
+          {
+            "fromQuantity": 144000,
+            "unitPrice": 0.0021
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 4,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_LED_R",
+        "R_LED_G",
+        "R_LED_B",
+        "R_BUZZ"
+      ],
+      "quantity": 4,
+      "comment": "330",
+      "requestedJlcPartNumber": "C25104",
+      "part": {
+        "lcsc": "C25104",
+        "mfr": "0402WGF3300TCE",
+        "package": "0402",
+        "category": "Resistors",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.001,
+        "stock": 2115786,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.001
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0008
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0007
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0007
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0005
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0005
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "BZ1"
+      ],
+      "quantity": 1,
+      "comment": "FUET-1230",
+      "requestedJlcPartNumber": "C391037",
+      "part": {
+        "lcsc": "C391037",
+        "mfr": "FUET-1230",
+        "package": "SMD,12x12mm",
+        "category": "Audio Products / Vibration Motors",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.4885,
+        "stock": 6144,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.4885
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 0.3803
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 0.3344
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.2771
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.2426
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.2262
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "F_MOTOR_VBUS"
+      ],
+      "quantity": 1,
+      "comment": "LTC1206-1300TS",
+      "requestedJlcPartNumber": "C52988551",
+      "part": {
+        "lcsc": "C52988551",
+        "mfr": "LTC1206-1300TS",
+        "package": "1206",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0499,
+        "stock": 65823,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0499
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.04
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.0351
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.0314
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0284
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.0269
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "D_MOTOR_BLOCK"
+      ],
+      "quantity": 1,
+      "comment": "SS34",
+      "requestedJlcPartNumber": "C2891718",
+      "part": {
+        "lcsc": "C2891718",
+        "mfr": "SS34",
+        "package": "SMA(DO-214AC)",
+        "category": "Diodes",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0327,
+        "stock": 37496,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0327
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.0259
+          },
+          {
+            "fromQuantity": 600,
+            "unitPrice": 0.0223
+          },
+          {
+            "fromQuantity": 2000,
+            "unitPrice": 0.0184
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0164
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0155
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_MOTOR_BULK"
+      ],
+      "quantity": 1,
+      "comment": "VT1V101M-CRE54",
+      "requestedJlcPartNumber": "C19271225",
+      "part": {
+        "lcsc": "C19271225",
+        "mfr": "VT1V101M-CRE54",
+        "package": "SMD,D6.3XL5.4mm",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0398,
+        "stock": 12158,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0398
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.032
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.028
+          },
+          {
+            "fromQuantity": 2000,
+            "unitPrice": 0.0251
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0228
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0217
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "D_MOTOR_TVS"
+      ],
+      "quantity": 1,
+      "comment": "SMAJ22CA",
+      "requestedJlcPartNumber": "C2842387",
+      "part": {
+        "lcsc": "C2842387",
+        "mfr": "SMAJ22CA",
+        "package": "SMA(DO-214AC)",
+        "category": "Circuit Protection",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0554,
+        "stock": 4965,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0554
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.0437
+          },
+          {
+            "fromQuantity": 300,
+            "unitPrice": 0.0378
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0334
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.0274
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0258
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "D_VBUS",
+        "D_VM"
+      ],
+      "quantity": 2,
+      "comment": "1N4148W",
+      "requestedJlcPartNumber": "C81598",
+      "part": {
+        "lcsc": "C81598",
+        "mfr": "1N4148W",
+        "package": "SOD-123",
+        "category": "Diodes",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0124,
+        "stock": 2942463,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0124
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.0098
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0075
+          },
+          {
+            "fromQuantity": 6000,
+            "unitPrice": 0.0066
+          },
+          {
+            "fromQuantity": 24000,
+            "unitPrice": 0.0063
+          },
+          {
+            "fromQuantity": 51000,
+            "unitPrice": 0.006
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "U3"
+      ],
+      "quantity": 1,
+      "comment": "HT7533-1",
+      "requestedJlcPartNumber": "C347186",
+      "part": {
+        "lcsc": "C347186",
+        "mfr": "HT7533-1",
+        "package": "SOT-89",
+        "category": "Power Management (PMIC)",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0484,
+        "stock": 217505,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0484
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.0383
+          },
+          {
+            "fromQuantity": 300,
+            "unitPrice": 0.0331
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0261
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.0246
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0235
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 3,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_VSYS",
+        "C_VM1",
+        "C_VM2"
+      ],
+      "quantity": 3,
+      "comment": "1u",
+      "requestedJlcPartNumber": "C7472958",
+      "part": {
+        "lcsc": "C7472958",
+        "mfr": "HGC0603R5105K500NTHJ",
+        "package": "0603",
+        "category": "Capacitors",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0147,
+        "stock": 459117,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0147
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.0116
+          },
+          {
+            "fromQuantity": 1500,
+            "unitPrice": 0.0099
+          },
+          {
+            "fromQuantity": 4000,
+            "unitPrice": 0.0088
+          },
+          {
+            "fromQuantity": 24000,
+            "unitPrice": 0.0079
+          },
+          {
+            "fromQuantity": 48000,
+            "unitPrice": 0.0075
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_3V3"
+      ],
+      "quantity": 1,
+      "comment": "10u",
+      "requestedJlcPartNumber": "C33546003",
+      "part": {
+        "lcsc": "C33546003",
+        "mfr": "HGC0603R5106K100NTHJ",
+        "package": "0603",
+        "category": "Capacitors",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0291,
+        "stock": 449929,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0291
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.0233
+          },
+          {
+            "fromQuantity": 600,
+            "unitPrice": 0.02
+          },
+          {
+            "fromQuantity": 4000,
+            "unitPrice": 0.0164
+          },
+          {
+            "fromQuantity": 8000,
+            "unitPrice": 0.0148
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0139
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "DRIVER"
+      ],
+      "quantity": 1,
+      "comment": "SS8812T-ET-TP",
+      "requestedJlcPartNumber": "C3010797",
+      "part": {
+        "lcsc": "C3010797",
+        "mfr": "SS8812T-ET-TP",
+        "package": "ETSSOP-28",
+        "category": "Motor Driver ICs",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.5665,
+        "stock": 2683,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.5665
+          },
+          {
+            "fromQuantity": 10,
+            "unitPrice": 0.4575
+          },
+          {
+            "fromQuantity": 30,
+            "unitPrice": 0.4021
+          },
+          {
+            "fromQuantity": 100,
+            "unitPrice": 0.3484
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.311
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.2947
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 29,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_CP",
+        "C_ADC_A",
+        "C_ADC_B"
+      ],
+      "quantity": 3,
+      "comment": "10n",
+      "requestedJlcPartNumber": "C15195",
+      "part": {
+        "lcsc": "C15195",
+        "mfr": "CL05B103KB5NNNC",
+        "package": "0402",
+        "category": "Capacitors",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0035,
+        "stock": 4369948,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0035
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0026
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0021
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0019
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0017
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0017
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "C_VCP",
+        "C_VMA",
+        "C_VMB"
+      ],
+      "quantity": 3,
+      "comment": "100n",
+      "requestedJlcPartNumber": "C960916",
+      "part": {
+        "lcsc": "C960916",
+        "mfr": "CL05B104KB5NNNC",
+        "package": "0402",
+        "category": "Capacitors",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0081,
+        "stock": 574314,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0081
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0062
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0053
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0047
+          },
+          {
+            "fromQuantity": 40000,
+            "unitPrice": 0.0044
+          },
+          {
+            "fromQuantity": 100000,
+            "unitPrice": 0.0043
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_VCP"
+      ],
+      "quantity": 1,
+      "comment": "1M",
+      "requestedJlcPartNumber": "C26083",
+      "part": {
+        "lcsc": "C26083",
+        "mfr": "0402WGF1004TCE",
+        "package": "0402",
+        "category": "Resistors",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0009,
+        "stock": 3800905,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0009
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0007
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0006
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0006
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0004
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0004
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_VREF_A_S",
+        "R_VREF_A_G",
+        "R_VREF_B_S",
+        "R_VREF_B_G",
+        "R_VBUS_BOT",
+        "R_NTC_PU"
+      ],
+      "quantity": 6,
+      "comment": "10k",
+      "requestedJlcPartNumber": "C25744",
+      "part": {
+        "lcsc": "C25744",
+        "mfr": "0402WGF1002TCE",
+        "package": "0402",
+        "category": "Resistors",
+        "isBasic": true,
+        "isPreferred": false,
+        "unitPrice": 0.0009,
+        "stock": 38297918,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0009
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0007
+          },
+          {
+            "fromQuantity": 3000,
+            "unitPrice": 0.0006
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0005
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0005
+          },
+          {
+            "fromQuantity": 50200,
+            "unitPrice": 0.0005
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "R_ISEN_A",
+        "R_ISEN_B"
+      ],
+      "quantity": 2,
+      "comment": "RL12FTNR250",
+      "requestedJlcPartNumber": "C160921",
+      "part": {
+        "lcsc": "C160921",
+        "mfr": "RL12FTNR250",
+        "package": "1206",
+        "category": "Resistors",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0141,
+        "stock": 56640,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0141
+          },
+          {
+            "fromQuantity": 500,
+            "unitPrice": 0.0112
+          },
+          {
+            "fromQuantity": 1500,
+            "unitPrice": 0.0096
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.0081
+          },
+          {
+            "fromQuantity": 25000,
+            "unitPrice": 0.0072
+          },
+          {
+            "fromQuantity": 50000,
+            "unitPrice": 0.0068
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "J1"
+      ],
+      "quantity": 1,
+      "comment": "BX-PH2.0-4PWT",
+      "requestedJlcPartNumber": "C18077892",
+      "part": {
+        "lcsc": "C18077892",
+        "mfr": "BX-PH2.0-4PWT",
+        "package": "SMD,P=2mm,卧贴",
+        "category": "Connectors",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0572,
+        "stock": 8945,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0572
+          },
+          {
+            "fromQuantity": 50,
+            "unitPrice": 0.0477
+          },
+          {
+            "fromQuantity": 150,
+            "unitPrice": 0.043
+          },
+          {
+            "fromQuantity": 1000,
+            "unitPrice": 0.0394
+          },
+          {
+            "fromQuantity": 2000,
+            "unitPrice": 0.0365
+          },
+          {
+            "fromQuantity": 5000,
+            "unitPrice": 0.035
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 6,
+        "throughHole": 0
+      }
+    },
+    {
+      "designators": [
+        "RT1"
+      ],
+      "quantity": 1,
+      "comment": "10k",
+      "requestedJlcPartNumber": "C95939",
+      "part": {
+        "lcsc": "C95939",
+        "mfr": "SDNT1005X103F3950FTF",
+        "package": "0402",
+        "category": "Sensors",
+        "isBasic": false,
+        "isPreferred": false,
+        "unitPrice": 0.0118,
+        "stock": 341704,
+        "priceTiers": [
+          {
+            "fromQuantity": 1,
+            "unitPrice": 0.0118
+          },
+          {
+            "fromQuantity": 200,
+            "unitPrice": 0.0095
+          },
+          {
+            "fromQuantity": 600,
+            "unitPrice": 0.0082
+          },
+          {
+            "fromQuantity": 2000,
+            "unitPrice": 0.0075
+          },
+          {
+            "fromQuantity": 10000,
+            "unitPrice": 0.0068
+          },
+          {
+            "fromQuantity": 20000,
+            "unitPrice": 0.0064
+          }
+        ],
+        "billing": null
+      },
+      "matchMethod": "jlc_part_number",
+      "footprintJoints": {
+        "smt": 2,
+        "throughHole": 0
+      }
+    }
+  ],
+  "excludedBomLines": [],
+  "total": 321.92,
+  "lowTotal": 299.9,
+  "highTotal": 344.78,
+  "shippingOptions": [
+    {
+      "carrier": "dhl",
+      "service": "DHL Express (DDP)",
+      "weightKg": 4.911,
+      "lineItems": [
+        {
+          "category": "shipping_and_taxes",
+          "key": "shipping",
+          "label": "Est. freight only, DHL Express (DDP) 4.911kg",
+          "cost": 78.73,
+          "lowCost": 55.11,
+          "highCost": 110.22,
+          "confidence": "heuristic",
+          "note": "Duties, fees and taxes are listed separately. Confirm freight at checkout."
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "import_taxes",
+          "label": "Import duties and taxes (35% of merchandise)",
+          "cost": 112.67,
+          "lowCost": 104.96,
+          "highCost": 120.67,
+          "confidence": "calibrated"
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "disbursement_fee",
+          "label": "Duty and tax disbursement fee",
+          "cost": 7.52,
+          "lowCost": 7.52,
+          "highCost": 7.52,
+          "confidence": "quoted"
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "sales_tax",
+          "label": "Sales tax (8.625% of merchandise)",
+          "cost": 27.77,
+          "lowCost": 25.87,
+          "highCost": 29.74,
+          "confidence": "calibrated"
+        }
+      ],
+      "total": 226.69,
+      "lowTotal": 193.46,
+      "highTotal": 268.15,
+      "grandTotal": 548.61,
+      "lowGrandTotal": 493.36,
+      "highGrandTotal": 612.93
+    },
+    {
+      "carrier": "ups",
+      "service": "UPS Express Saver (DDP)",
+      "weightKg": 4.911,
+      "lineItems": [
+        {
+          "category": "shipping_and_taxes",
+          "key": "shipping",
+          "label": "Est. freight only, UPS Express Saver (DDP) 4.911kg",
+          "cost": 104.87,
+          "lowCost": 73.41,
+          "highCost": 146.82,
+          "confidence": "heuristic",
+          "note": "Duties, fees and taxes are listed separately. Confirm freight at checkout."
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "import_taxes",
+          "label": "Import duties and taxes (35% of merchandise)",
+          "cost": 112.67,
+          "lowCost": 104.96,
+          "highCost": 120.67,
+          "confidence": "calibrated"
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "disbursement_fee",
+          "label": "Duty and tax disbursement fee",
+          "cost": 4.44,
+          "lowCost": 4.44,
+          "highCost": 4.44,
+          "confidence": "quoted"
+        },
+        {
+          "category": "shipping_and_taxes",
+          "key": "sales_tax",
+          "label": "Sales tax (8.625% of merchandise)",
+          "cost": 27.77,
+          "lowCost": 25.87,
+          "highCost": 29.74,
+          "confidence": "calibrated"
+        }
+      ],
+      "total": 249.75,
+      "lowTotal": 208.68,
+      "highTotal": 301.67,
+      "grandTotal": 571.67,
+      "lowGrandTotal": 508.58,
+      "highGrandTotal": 646.45
+    }
+  ],
+  "grandTotal": 548.61,
+  "lowGrandTotal": 493.36,
+  "highGrandTotal": 612.93,
+  "warnings": [
+    "8 paste openings on the bottom are not on a through-hole pin and no parts are placed there; not counted as joints"
+  ]
+}

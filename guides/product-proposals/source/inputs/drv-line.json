@@ -1,0 +1,60 @@
+{
+  "order": {
+    "quantity": 100,
+    "assembledQuantity": 100,
+    "assembly": "standard",
+    "surfaceFinish": "hasl_lead_free",
+    "carrier": "dhl"
+  },
+  "priceTableVersion": "2026-12-22",
+  "driver": {
+    "designators": [
+      "DRIVER"
+    ],
+    "quantity": 1,
+    "comment": "DRV8825PWPR",
+    "requestedJlcPartNumber": "C81582",
+    "part": {
+      "lcsc": "C81582",
+      "mfr": "DRV8825PWPR",
+      "package": "HTSSOP-28-EP",
+      "category": "Motor Driver ICs",
+      "isBasic": false,
+      "isPreferred": false,
+      "unitPrice": 2.3621,
+      "stock": 4269,
+      "priceTiers": [
+        {
+          "fromQuantity": 1,
+          "unitPrice": 2.3621
+        },
+        {
+          "fromQuantity": 10,
+          "unitPrice": 2.0577
+        },
+        {
+          "fromQuantity": 30,
+          "unitPrice": 1.8412
+        },
+        {
+          "fromQuantity": 100,
+          "unitPrice": 1.6588
+        },
+        {
+          "fromQuantity": 500,
+          "unitPrice": 1.5677
+        },
+        {
+          "fromQuantity": 1000,
+          "unitPrice": 1.5302
+        }
+      ],
+      "billing": null
+    },
+    "matchMethod": "jlc_part_number",
+    "footprintJoints": {
+      "smt": 29,
+      "throughHole": 0
+    }
+  }
+}

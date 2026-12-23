@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "moduleResolution": "Bundler",
+    "module": "ESNext",
+    "target": "ESNext",
+    "jsx": "react-jsx",
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "types": [
+      "tscircuit",
+      "bun"
+    ]
+  },
+  "include": [
+    "*.tsx",
+    "*.ts",
+    "board/**/*.tsx",
+    "board/**/*.ts",
+    "tools/*.ts",
+    "tools/*.tsx"
+  ]
+}

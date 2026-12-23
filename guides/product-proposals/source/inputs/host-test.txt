@@ -1,0 +1,8 @@
+PASS timer probe with outputs inactive and SysTick wrap
+PASS atomic voltage overrides, interlocks, exact PDOs, fallback, loss, rejection and timeout
+PASS board-local unsafe mode, reboot, stale heartbeat, failed writes and explicit revocation
+PASS exact PD melody timing, timeout, retries, wrap, recovery, thermal priority and byte songs
+PASS tracking retarget, reversal, bounds, wrap, convergence, idle release, wake and trips
+PASS telemetry under motion, bounded formatter use and USB packet retry
+PASS 800 RPM at all resolutions, speed bounds, ramp, reversal, stop, finite hold and IRQ interlocks
+PASS buzzer, phases, power, fault, temperature, watchdog, timer wrap, finite move, bootloader

@@ -1,0 +1,549 @@
+[
+  {
+    "type": "source_project_metadata",
+    "source_project_metadata_id": "source_project_metadata_0",
+    "software_used_string": "@tscircuit/core@0.0.2554"
+  },
+  {
+    "type": "datasheet_document",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "part": "PRODUCT PROPOSALS",
+    "title": "Product Proposal Authoring Guidelines",
+    "revision": "D",
+    "date": "2026-12-23",
+    "author": "tscircuit",
+    "logo_src": "assets/wordmark.svg",
+    "logo_alt": "tscircuit",
+    "logo_href": "https://tscircuit.com",
+    "paper_size": "letter",
+    "section_numbering": "none"
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PRODUCT%20PROPOSALS/block/2",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/authoring",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/2/text/0",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/2",
+    "order": 0,
+    "format": "plain",
+    "text": "Use these headings in order. Put product-specific details inside each section. Give a reason for any inapplicable section. The section names link to the worked example."
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/authoring",
+    "order": 1,
+    "name": "standard",
+    "number": "1",
+    "columns": [
+      "No.",
+      "Section",
+      "Required content"
+    ],
+    "caption": "Standard Section Order and Required Content",
+    "widths": [
+      6,
+      29,
+      65
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/0",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 0,
+    "cells": [
+      1,
+      "Features",
+      "List supported functions and settings with units. Distinguish software commands from measured performance."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/1",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 1,
+    "cells": [
+      2,
+      "Applications",
+      "Name the intended uses, load and operating environment."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/2",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 2,
+    "cells": [
+      3,
+      "Description",
+      "State the function, configuration, supplied parts and external equipment. Identify each revision."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/3",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 3,
+    "cells": [
+      4,
+      "Functional Block Diagram",
+      "Render systemblock.page from TSX. Label directions, rails and interfaces. Bind blocks to actual component references."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/4",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 4,
+    "cells": [
+      5,
+      "Pin Configuration and Functions",
+      "Give the viewing direction, pin 1, pin assignments, mating parts, indicators, programming access and cable orientation."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/5",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 5,
+    "cells": [
+      6,
+      "Specifications",
+      "List conditions, min/typ/max, units and sources. Separate device ratings, operating targets, protections and measured limits."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/6",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 6,
+    "cells": [
+      7,
+      "Functional Description",
+      "Explain control, power flow, modes, timing, limits and fault recovery. Show the governing calculation or waveform."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/7",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 7,
+    "cells": [
+      8,
+      "Design Tradeoffs",
+      "Compare a baseline at the same quantity. Quantify cost, capability lost, effect on the user and the validation needed."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/8",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 8,
+    "cells": [
+      9,
+      "Mechanical Data",
+      "Show fitted and exploded views and a dimensioned section. Specify datums, tolerances, materials, clearances and hardware."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/9",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 9,
+    "cells": [
+      10,
+      "Assembly Instructions",
+      "Give the fit, orientation, fastener engagement and access details specific to the assembly."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/10",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 10,
+    "cells": [
+      11,
+      "Bill of Materials",
+      "Link every LCSC ID to its part page. Include references, manufacturer part number, fitted quantity and USD per board at Q100."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/11",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 11,
+    "cells": [
+      12,
+      "Unit Cost",
+      "Separate fabrication, assembly, components, delivery, final hardware, test, yield and packing. Identify unquoted items."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/12",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 12,
+    "cells": [
+      13,
+      "Bring-Up Procedure",
+      "Give only the steps required to program the device. Name the port, boot sequence and flash command, if needed."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/13",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 13,
+    "cells": [
+      14,
+      "Verification and Qualification",
+      "Record results by revision, sample size and conditions. Identify the specific measurement or rating still needed."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard/row/14",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/standard",
+    "order": 14,
+    "cells": [
+      15,
+      "References and Revision History",
+      "Link the released design, source data, firmware, CAD and logs. State the decision requested and changes since the previous issue."
+    ]
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/6",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7/text/0",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7",
+    "order": 0,
+    "format": "plain",
+    "text": "Define the shipped assembly in "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7/text/1",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7",
+    "order": 1,
+    "format": "code",
+    "text": "product.circuit.tsx"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7/text/2",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7",
+    "order": 2,
+    "format": "plain",
+    "text": ". Use"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7/text/3",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7",
+    "order": 3,
+    "format": "plain",
+    "text": " "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7/text/4",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7",
+    "order": 4,
+    "format": "code",
+    "text": "assembly.device"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7/text/5",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7",
+    "order": 5,
+    "format": "plain",
+    "text": " for the product and "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7/text/6",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7",
+    "order": 6,
+    "format": "code",
+    "text": "systemblock.page"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7/text/7",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7",
+    "order": 7,
+    "format": "plain",
+    "text": " "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7/text/8",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/7",
+    "order": 8,
+    "format": "plain",
+    "text": "inside the board. Resolve each block to a PCB reference."
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PRODUCT%20PROPOSALS/block/8",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/6",
+    "order": 1,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/8/text/0",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/8",
+    "order": 0,
+    "format": "plain",
+    "text": "Attach fasteners to the bearing faces in the fitted model. Model the actual removal order in "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/8/text/1",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/8",
+    "order": 1,
+    "format": "code",
+    "text": "assembly.explosion.stage"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/8/text/2",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/8",
+    "order": 2,
+    "format": "plain",
+    "text": ". Check tool clearance, cable access and indicator visibility."
+  },
+  {
+    "type": "datasheet_block_group",
+    "datasheet_block_group_id": "datasheet_document_PRODUCT%20PROPOSALS/block/6",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/5",
+    "order": 0
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/9",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10/text/0",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10",
+    "order": 0,
+    "format": "plain",
+    "text": "Copy "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10/text/1",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10",
+    "order": 1,
+    "format": "code",
+    "text": "template.tsx"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10/text/2",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10",
+    "order": 2,
+    "format": "plain",
+    "text": " and fill the section bodies. The"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10/text/3",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10",
+    "order": 3,
+    "format": "plain",
+    "text": " "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10/text/4",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10",
+    "order": 4,
+    "format": "code",
+    "text": "datasheet"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10/text/5",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10",
+    "order": 5,
+    "format": "plain",
+    "text": " namespace and "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10/text/6",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10",
+    "order": 6,
+    "format": "code",
+    "text": "standard.tsx"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10/text/7",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/10",
+    "order": 7,
+    "format": "plain",
+    "text": " supply the document structure. Share source data across figures, limits and cost tables."
+  },
+  {
+    "type": "datasheet_block_code",
+    "datasheet_block_code_id": "datasheet_document_PRODUCT%20PROPOSALS/block/11",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/9",
+    "order": 1,
+    "text": "import { datasheet as ds } from \"tscircuit\"\n<ds.table caption=\"Supply Characteristics\"\n  columns={[\"Parameter\", \"Typ\", \"Unit\"]}\n  rows={[[\"Logic supply\", 3.3, \"V\"]]} />"
+  },
+  {
+    "type": "datasheet_block_group",
+    "datasheet_block_group_id": "datasheet_document_PRODUCT%20PROPOSALS/block/9",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/5",
+    "order": 1
+  },
+  {
+    "type": "datasheet_block_columns",
+    "datasheet_block_columns_id": "datasheet_document_PRODUCT%20PROPOSALS/block/5",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/4",
+    "order": 0
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PRODUCT%20PROPOSALS/block/4",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/authoring",
+    "order": 2,
+    "title": "Authoring in TSX",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PRODUCT%20PROPOSALS/block/13",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/12",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/13/text/0",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/13",
+    "order": 0,
+    "format": "plain",
+    "text": "Match the system diagram, board and priced BOM to one release. Trace a connection through its net, pin and part page. Divide billed line totals by 100. Count fixed fees once."
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PRODUCT%20PROPOSALS/block/14",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/12",
+    "order": 1,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/14/text/0",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/14",
+    "order": 0,
+    "format": "plain",
+    "text": "Limit Section 13 to one or two sentences about programming. Omit general bench instructions. Put limits in Section 6 and supporting evidence in Section 14."
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PRODUCT%20PROPOSALS/block/15",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/12",
+    "order": 2,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PRODUCT%20PROPOSALS/block/15/text/0",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/block/15",
+    "order": 0,
+    "format": "plain",
+    "text": "Print at 100%. Deliver the product PDF, TSX, CAD, priced BOM and test record together."
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PRODUCT%20PROPOSALS/block/12",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "parent_datasheet_block_id": "datasheet_document_PRODUCT%20PROPOSALS/named/authoring",
+    "order": 3,
+    "title": "Review and Release",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_PRODUCT%20PROPOSALS/named/authoring",
+    "datasheet_document_id": "datasheet_document_PRODUCT%20PROPOSALS",
+    "order": 0,
+    "name": "authoring"
+  }
+]

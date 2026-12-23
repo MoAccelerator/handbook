@@ -1,0 +1,2470 @@
+[
+  {
+    "type": "source_project_metadata",
+    "source_project_metadata_id": "source_project_metadata_0",
+    "software_used_string": "@tscircuit/core@0.0.2554"
+  },
+  {
+    "type": "datasheet_document",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "part": "CH-NEMA17",
+    "title": "CH-NEMA17 USB-C Stepper Motor Controller",
+    "revision": "D",
+    "date": "2026-12-23",
+    "author": "tscircuit",
+    "logo_src": "assets/wordmark.svg",
+    "logo_alt": "tscircuit",
+    "logo_href": "https://tscircuit.com",
+    "source_code": "Product proposal",
+    "source_edition": "PCB v0.6.3",
+    "source_url": "https://tscircuit.com/seveibar/nema17-usb-stepper?version=0.6.3#files",
+    "paper_size": "letter",
+    "section_numbering": "decimal"
+  },
+  {
+    "type": "datasheet_block_list",
+    "datasheet_block_list_id": "datasheet_document_CH-NEMA17/block/5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/features",
+    "order": 0,
+    "ordered": false
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 0,
+    "text": "One two-phase bipolar stepper motor",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 1,
+    "text": "USB full-speed serial control through DATA",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 2,
+    "text": "Separate USB-C Power Delivery input through PWR",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 3,
+    "text": "3.3 V logic supply from either USB port",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 4,
+    "text": "CH32X035G8R6 and SS8812T dual H-bridge",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 5,
+    "text": "Full, half and quarter-step commands",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/6",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 6,
+    "text": "Up to 800 increments/rev with a 1.8° motor",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/7",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 7,
+    "text": "1 to 800 RPM speed commands",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/8",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 8,
+    "text": "Finite moves, continuous rotation and hold",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/9",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 9,
+    "text": "396 mA nominal peak current target per phase",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/10",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 10,
+    "text": "Input fuse, reverse-current blocking and transient suppression",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/11",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 11,
+    "text": "Overtemperature shutdown and heartbeat timeout",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/12",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 12,
+    "text": "RGB status LED, buzzer and USB bootloader",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/5/item/13",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/5",
+    "order": 13,
+    "text": "Four M3 mounting holes on a 31 mm square",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/features",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/3",
+    "order": 0,
+    "name": "features",
+    "number": "1",
+    "title": "Features",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_list",
+    "datasheet_block_list_id": "datasheet_document_CH-NEMA17/block/7",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/applications",
+    "order": 0,
+    "ordered": false
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/7/item/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/7",
+    "order": 0,
+    "text": "Computer-controlled motion on a test bench",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/7/item/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/7",
+    "order": 1,
+    "text": "Positioning fixtures for light, repeatable loads",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/7/item/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/7",
+    "order": 2,
+    "text": "Open-loop motion in automation prototypes",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/applications",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/3",
+    "order": 1,
+    "name": "applications",
+    "number": "2",
+    "title": "Applications",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_group",
+    "datasheet_block_group_id": "datasheet_document_CH-NEMA17/block/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/2",
+    "order": 0
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/10",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/description",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/10/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/10",
+    "order": 0,
+    "format": "plain",
+    "text": "The CH-NEMA17 mounts on the rear of a four-wire NEMA 17 motor. A host sends speed, direction and position commands over DATA. PWR supplies the motor bridge. Either port can power the logic."
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/11",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/description",
+    "order": 1,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/11/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/11",
+    "order": 0,
+    "format": "plain",
+    "text": "The CH32X035 negotiates USB power and sequences both windings. The SS8812T regulates winding current. Reported position counts commanded steps. The assembly has no shaft encoder."
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/12",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/description",
+    "order": 2,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/12/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/12",
+    "order": 0,
+    "format": "plain",
+    "text": "The unit includes a programmed board, a one-piece cover and four mounting screws. The user supplies the motor, PH lead, host, cables and USB-PD source."
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_CH-NEMA17/block/13",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/description",
+    "order": 3,
+    "number": "1",
+    "columns": [
+      "Item",
+      "Configuration"
+    ],
+    "caption": "Product Information",
+    "widths": [
+      40,
+      60
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/13/row/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/13",
+    "order": 0,
+    "cells": [
+      "Model",
+      "CH-NEMA17"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/13/row/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/13",
+    "order": 1,
+    "cells": [
+      "PCB",
+      "v0.6.3, 4-layer FR-4"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/13/row/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/13",
+    "order": 2,
+    "cells": [
+      "Board size",
+      "42.30 × 42.32 × 1.60 mm"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/13/row/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/13",
+    "order": 3,
+    "cells": [
+      "Firmware",
+      "v0.5.0, native C"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/13/row/4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/13",
+    "order": 4,
+    "cells": [
+      "Housing",
+      "Variant 2, translucent"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/13/row/5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/13",
+    "order": 5,
+    "cells": [
+      "Product source",
+      "product.circuit.tsx"
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/description",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/8",
+    "order": 0,
+    "name": "description",
+    "number": "3",
+    "title": "Description",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_group",
+    "datasheet_block_group_id": "datasheet_document_CH-NEMA17/block/8",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/2",
+    "order": 1
+  },
+  {
+    "type": "datasheet_block_columns",
+    "datasheet_block_columns_id": "datasheet_document_CH-NEMA17/block/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-1",
+    "order": 0
+  },
+  {
+    "type": "datasheet_block_image",
+    "datasheet_block_image_id": "datasheet_document_CH-NEMA17/named/system",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/architecture",
+    "order": 0,
+    "name": "system",
+    "number": "1",
+    "alt": "DATA and PWR feed the logic supply. PWR feeds the bridge through a fuse and diode. U1 controls the bridge and J1 connects the windings.",
+    "caption": "Power and signal paths",
+    "size": "wide",
+    "src": "generated/system-print.svg"
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/16",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/architecture",
+    "order": 1,
+    "tone": "note"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/16/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/16",
+    "order": 0,
+    "format": "plain",
+    "text": "Dashed lines carry power. Solid lines carry signals. For pin assignments, see"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/16/text/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/16",
+    "order": 1,
+    "format": "plain",
+    "text": " "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/16/text/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/16",
+    "order": 2,
+    "format": "ref",
+    "text": "Section 5",
+    "target_datasheet_block_id": "datasheet_document_CH-NEMA17/named/interfaces"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/16/text/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/16",
+    "order": 3,
+    "format": "plain",
+    "text": "."
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/architecture",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-1",
+    "order": 1,
+    "name": "architecture",
+    "number": "4",
+    "title": "Functional Block Diagram",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_CH-NEMA17/named/page-1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "order": 0,
+    "name": "page-1"
+  },
+  {
+    "type": "datasheet_block_image",
+    "datasheet_block_image_id": "datasheet_document_CH-NEMA17/named/pinout",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/interfaces",
+    "order": 0,
+    "name": "pinout",
+    "number": "2",
+    "alt": "Component side. USB ports uppermost, DATA at left. J1 pin 1 is nearest the lower edge.",
+    "caption": "Component side, cover removed. Dimensions in mm.",
+    "size": "wide",
+    "src": "generated/plan.svg"
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_CH-NEMA17/named/terminals",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/interfaces",
+    "order": 1,
+    "name": "terminals",
+    "number": "2",
+    "columns": [
+      "Reference",
+      "Pin",
+      "Signal",
+      "Function"
+    ],
+    "caption": "Terminal Functions",
+    "widths": [
+      19,
+      13,
+      17,
+      51
+    ],
+    "notes": [
+      "J1 mates with a 2.0 mm pitch PHR-4 housing. Pins 1 and 2 carry winding A. Pins 3 and 4 carry winding B."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/terminals/row/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/terminals",
+    "order": 0,
+    "cells": [
+      "J_USB",
+      "USB-C",
+      "DATA",
+      "USB full-speed data and 5 V logic supply. Connect to the host."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/terminals/row/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/terminals",
+    "order": 1,
+    "cells": [
+      "J_MOTOR_USB",
+      "USB-C",
+      "PWR",
+      "Motor supply. CC1 and CC2 connect to the PD controller in U1."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/terminals/row/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/terminals",
+    "order": 2,
+    "cells": [
+      "J1",
+      "1",
+      "A+",
+      "Winding A, first end. DRIVER.AOUT1. Lowest pin in Figure 2."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/terminals/row/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/terminals",
+    "order": 3,
+    "cells": [
+      "J1",
+      "2",
+      "A−",
+      "Winding A, second end. DRIVER.AOUT2."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/terminals/row/4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/terminals",
+    "order": 4,
+    "cells": [
+      "J1",
+      "3",
+      "B+",
+      "Winding B, first end. DRIVER.BOUT1."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/terminals/row/5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/terminals",
+    "order": 5,
+    "cells": [
+      "J1",
+      "4",
+      "B−",
+      "Winding B, second end. DRIVER.BOUT2."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/terminals/row/6",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/terminals",
+    "order": 6,
+    "cells": [
+      "Debug pads",
+      "Left to right",
+      "Programming",
+      "3V3, SWDIO, SWCLK, RST, GND. View as in Figure 2."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/terminals/row/7",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/terminals",
+    "order": 7,
+    "cells": [
+      "SW_BOOT",
+      "Pushbutton",
+      "BOOT",
+      "Hold while connecting DATA to enter the WCH USB loader."
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/interfaces",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-2",
+    "order": 0,
+    "name": "interfaces",
+    "number": "5",
+    "title": "Pin Configuration and Functions",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_CH-NEMA17/named/ratings",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/specifications",
+    "order": 0,
+    "name": "ratings",
+    "number": "3",
+    "columns": [
+      "Parameter",
+      "Conditions",
+      "Min",
+      "Typ",
+      "Max",
+      "Unit"
+    ],
+    "caption": "Electrical and Timing Characteristics",
+    "widths": [
+      25,
+      42,
+      8,
+      9,
+      8,
+      8
+    ],
+    "test_conditions": "PCB v0.6.3 and firmware v0.5.0. Entries are design settings or component limits.",
+    "notes": [
+      "(1) USB-PD firmware targets. Board input qualification is documented in Section 14.",
+      "(2) The IC range does not define a board input rating. At 8.7 V, the fuse and diode have 0.5 V of combined margin.",
+      "(3) Calculated peak setpoint. Continuous phase current and shaft speed under load have not been characterized."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/ratings/row/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/ratings",
+    "order": 0,
+    "cells": [
+      "DATA supply",
+      "USB VBUS, logic only",
+      "",
+      "5",
+      "",
+      "V"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/ratings/row/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/ratings",
+    "order": 1,
+    "cells": [
+      "Logic supply",
+      "U3 output, nominal",
+      "",
+      "3.3",
+      "",
+      "V"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/ratings/row/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/ratings",
+    "order": 2,
+    "cells": [
+      "PWR voltage (1)",
+      "9 V contract, firmware window before fuse",
+      "8.7",
+      "9",
+      "9.5",
+      "V"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/ratings/row/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/ratings",
+    "order": 3,
+    "cells": [
+      "Source capability (1)",
+      "Advertised current at the 9 V profile",
+      "0.5",
+      "",
+      "",
+      "A"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/ratings/row/4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/ratings",
+    "order": 4,
+    "cells": [
+      "Bridge supply (2)",
+      "SS8812T VM pin, IC operating range",
+      "8.2",
+      "",
+      "36",
+      "V"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/ratings/row/5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/ratings",
+    "order": 5,
+    "cells": [
+      "Current reference",
+      "30% PWM duty, equal 10 kΩ divider",
+      "",
+      "0.495",
+      "",
+      "V"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/ratings/row/6",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/ratings",
+    "order": 6,
+    "cells": [
+      "Phase current (3)",
+      "100% selection, 0.25 Ω sense resistor",
+      "",
+      "396",
+      "",
+      "mA"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/ratings/row/7",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/ratings",
+    "order": 7,
+    "cells": [
+      "Speed command",
+      "200 full steps/rev, all supported modes",
+      "1",
+      "",
+      "800",
+      "RPM"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/ratings/row/8",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/ratings",
+    "order": 8,
+    "cells": [
+      "Heartbeat timeout",
+      "Active motion or hold",
+      "",
+      "1.5",
+      "",
+      "s"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/ratings/row/9",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/ratings",
+    "order": 9,
+    "cells": [
+      "Supervision interval",
+      "Maximum foreground gap during motion",
+      "",
+      "",
+      "5",
+      "ms"
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/specifications",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-2",
+    "order": 1,
+    "name": "specifications",
+    "number": "6",
+    "title": "Specifications",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_CH-NEMA17/named/page-2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "order": 1,
+    "name": "page-2"
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/25",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/operation",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/25/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/25",
+    "order": 0,
+    "format": "strong",
+    "text": "Power path."
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/25/text/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/25",
+    "order": 1,
+    "format": "plain",
+    "text": " D_VBUS and D_VM feed U3 through a diode OR. PWR reaches the bridge through a 3 A one-time fuse and an SS34 blocking diode. An SMAJ22CA and 100 µF capacitor sit across the motor rail. The ADC senses PWR before the fuse. VM is the voltage after the blocking diode."
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/26",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/operation",
+    "order": 1,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/26/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/26",
+    "order": 0,
+    "format": "strong",
+    "text": "Current control."
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/26/text/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/26",
+    "order": 1,
+    "format": "plain",
+    "text": " A 100 nF capacitor filters each divided PWM reference. The timer advances in quarter steps in all modes. Firmware selects winding polarity and 0%, 38%, 71% or 100% current. Each phase has its own current shunt."
+  },
+  {
+    "type": "datasheet_block_code",
+    "datasheet_block_code_id": "datasheet_document_CH-NEMA17/block/27",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/operation",
+    "order": 2,
+    "text": "VREF = 3.3 V × 10 kΩ / (10 kΩ + 10 kΩ) × 144 / 480 = 0.495 V\nIpeak = VREF / (5 × Rsense) = 0.495 V / (5 × 0.25 Ω) = 0.396 A"
+  },
+  {
+    "type": "datasheet_block_image",
+    "datasheet_block_image_id": "datasheet_document_CH-NEMA17/named/phase",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/operation",
+    "order": 3,
+    "name": "phase",
+    "number": "3",
+    "alt": "Sixteen quarter-step commands. Solid trace is phase A, dashed trace is phase B. The signals are offset by four increments.",
+    "caption": "Normalized winding current commands over one electrical cycle",
+    "size": "wide",
+    "src": "generated/phase.svg"
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/29",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/operation",
+    "order": 4,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/29/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/29",
+    "order": 0,
+    "format": "strong",
+    "text": "Fault response."
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/29/text/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/29",
+    "order": 1,
+    "format": "plain",
+    "text": " Start requires a valid RT1 reading below 60 °C. The alarm threshold is 65 °C. Firmware disables the bridge at 75 °C or on sensor failure, nFAULT, USB loss, power loss or timeout. The SS8812T also provides overcurrent and thermal shutdown."
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/30",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/operation",
+    "order": 5,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/30/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/30",
+    "order": 0,
+    "format": "strong",
+    "text": "Indication."
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/30/text/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/30",
+    "order": 1,
+    "format": "plain",
+    "text": " D_STATUS shows yellow while waiting for power, green when ready or holding, blue during commanded motion and red for an alarm or fault. Green can indicate energized windings."
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/operation",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-3",
+    "order": 0,
+    "name": "operation",
+    "number": "7",
+    "title": "Functional Description",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_CH-NEMA17/block/32",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/tradeoffs",
+    "order": 0,
+    "number": "4",
+    "columns": [
+      "Characteristic",
+      "Proposed design",
+      "Previous design"
+    ],
+    "caption": "Design Comparison at Q100",
+    "widths": [
+      27,
+      35,
+      38
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/32/row/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/32",
+    "order": 0,
+    "cells": [
+      "Controller / bridge",
+      "CH32X035 / SS8812T",
+      "RP2040 / DRV8825"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/32/row/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/32",
+    "order": 1,
+    "cells": [
+      "Phase generation",
+      "Controller sequences two phases",
+      "STEP/DIR with internal indexer"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/32/row/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/32",
+    "order": 2,
+    "cells": [
+      "Supported commands",
+      "Full, 1/2, 1/4",
+      "Full through 1/16 in firmware, 1/32 in IC"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/32/row/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/32",
+    "order": 3,
+    "cells": [
+      "Finest increment (1.8° motor)",
+      "0.45° (800 per revolution)",
+      "0.1125° (3,200 per revolution)"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/32/row/4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/32",
+    "order": 4,
+    "cells": [
+      "Driver IC, USD per board",
+      "0.3484",
+      "1.6588"
+    ]
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/33",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/tradeoffs",
+    "order": 1,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/33/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/33",
+    "order": 0,
+    "format": "plain",
+    "text": "The SS8812T saves $"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/33/text/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/33",
+    "order": 1,
+    "format": "plain",
+    "text": "1.31"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/33/text/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/33",
+    "order": 2,
+    "format": "plain",
+    "text": " per board on the driver IC. Its finest command is four times coarser. Compare low-speed vibration, torque and loaded position error before selecting the lower-cost design."
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/tradeoffs",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-3",
+    "order": 1,
+    "name": "tradeoffs",
+    "number": "8",
+    "title": "Design Tradeoffs",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_CH-NEMA17/named/page-3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "order": 2,
+    "name": "page-3"
+  },
+  {
+    "type": "datasheet_block_image",
+    "datasheet_block_image_id": "datasheet_document_CH-NEMA17/named/exploded",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/37",
+    "order": 0,
+    "name": "exploded",
+    "number": "4",
+    "alt": "Four M3 screws above the counterbores in the cover, component side of the PCB below. Dashed axes pass through MH1 to MH4.",
+    "caption": "Exploded view, motor omitted",
+    "size": "regular",
+    "src": "generated/explode.png"
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/39",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/37",
+    "order": 1,
+    "tone": "note"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/39/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/39",
+    "order": 0,
+    "format": "plain",
+    "text": "The screw length is illustrative. All four heads bear on the cover. The motor threads lie below the PCB."
+  },
+  {
+    "type": "datasheet_block_group",
+    "datasheet_block_group_id": "datasheet_document_CH-NEMA17/block/37",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/36",
+    "order": 0
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_CH-NEMA17/block/41",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/40",
+    "order": 0,
+    "number": "5",
+    "columns": [
+      "Feature",
+      "Dimension (mm)"
+    ],
+    "caption": "Nominal Dimensions",
+    "widths": [
+      58,
+      42
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 0,
+    "cells": [
+      "PCB, width × height",
+      "42.30 × 42.32"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 1,
+    "cells": [
+      "PCB thickness",
+      "1.60"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 2,
+    "cells": [
+      "Hole pattern, X × Y",
+      "31.00 × 31.00"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 3,
+    "cells": [
+      "Plated holes MH1 to MH4",
+      "4 × Ø3.30"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 4,
+    "cells": [
+      "Cover, W × H × D",
+      "42 × 42 × 10.20"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 5,
+    "cells": [
+      "Roof / side wall",
+      "2.00 / 1.40"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/6",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 6,
+    "cells": [
+      "Bore / counterbore",
+      "Ø3.60 / Ø6.60"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/7",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 7,
+    "cells": [
+      "USB openings",
+      "2 × 9.80 × 3.70"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/8",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 8,
+    "cells": [
+      "USB center spacing",
+      "13.00"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/9",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 9,
+    "cells": [
+      "PH opening",
+      "12.90 × 6.05"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/10",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 10,
+    "cells": [
+      "Internal height",
+      "8.20"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/41/row/11",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/41",
+    "order": 11,
+    "cells": [
+      "Capacitor height, max",
+      "7.70"
+    ]
+  },
+  {
+    "type": "datasheet_block_image",
+    "datasheet_block_image_id": "datasheet_document_CH-NEMA17/named/section",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/40",
+    "order": 1,
+    "name": "section",
+    "number": "5",
+    "alt": "Cross section of the head, cover foot and PCB showing the 5.60 mm seat and 1.60 mm board thickness.",
+    "caption": "Fastener section, dimensions in mm",
+    "size": "compact",
+    "src": "generated/section.svg"
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/43",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/40",
+    "order": 2,
+    "tone": "note"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/43/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/43",
+    "order": 0,
+    "format": "plain",
+    "text": "PCB midplane is Z = 0. The component face is at Z = +0.80 mm. Seat centers are at X, Y = ±15.50 mm and Z = +"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/43/text/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/43",
+    "order": 1,
+    "format": "plain",
+    "text": "6.40"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/43/text/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/43",
+    "order": 2,
+    "format": "plain",
+    "text": " mm."
+  },
+  {
+    "type": "datasheet_block_group",
+    "datasheet_block_group_id": "datasheet_document_CH-NEMA17/block/40",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/36",
+    "order": 1
+  },
+  {
+    "type": "datasheet_block_columns",
+    "datasheet_block_columns_id": "datasheet_document_CH-NEMA17/block/36",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/mechanical",
+    "order": 0
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/44",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/mechanical",
+    "order": 1,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/44/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/44",
+    "order": 0,
+    "format": "strong",
+    "text": "Fastener length."
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/44/text/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/44",
+    "order": 1,
+    "format": "plain",
+    "text": " Add the actual insulation or spacer thickness and required thread engagement to the 7.20 mm stack under the head (5.60 mm cover seat + 1.60 mm PCB). Thread depth and torque depend on the motor."
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/mechanical",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-4",
+    "order": 0,
+    "name": "mechanical",
+    "number": "9",
+    "title": "Mechanical Data",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_image",
+    "datasheet_block_image_id": "datasheet_document_CH-NEMA17/named/fitted",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/47",
+    "order": 0,
+    "name": "fitted",
+    "number": "6",
+    "alt": "The one-piece cover seats on four PCB pads. The two USB openings and J1 opening face outward.",
+    "caption": "Completed assembly",
+    "size": "compact",
+    "src": "generated/fit.png"
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/49",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/47",
+    "order": 1,
+    "tone": "note"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/49/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/49",
+    "order": 0,
+    "format": "plain",
+    "text": "The 2 mm roof covers BOOT and D_STATUS. The one-piece cover uses translucent material for the indicator."
+  },
+  {
+    "type": "datasheet_block_group",
+    "datasheet_block_group_id": "datasheet_document_CH-NEMA17/block/47",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/46",
+    "order": 0
+  },
+  {
+    "type": "datasheet_block_list",
+    "datasheet_block_list_id": "datasheet_document_CH-NEMA17/block/51",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/50",
+    "order": 0,
+    "ordered": true
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/51/item/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/51",
+    "order": 0,
+    "text": "Program through the DATA port before installing the cover. BOOT sits under the roof.",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/51/item/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/51",
+    "order": 1,
+    "text": "Align MH1 to MH4 with the motor’s 31 mm mounting pattern. Face the components away from the motor.",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/51/item/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/51",
+    "order": 2,
+    "text": "Lower the cover vertically with its two USB slots over DATA and PWR and its side opening over J1. The four feet rest on the plated pads.",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_CH-NEMA17/block/51/item/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/51",
+    "order": 3,
+    "text": "Insert four M3 screws from above the cover, through the PCB and into the motor. The heads seat in the cover counterbores.",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_group",
+    "datasheet_block_group_id": "datasheet_document_CH-NEMA17/block/50",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/46",
+    "order": 1
+  },
+  {
+    "type": "datasheet_block_columns",
+    "datasheet_block_columns_id": "datasheet_document_CH-NEMA17/block/46",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/assembly",
+    "order": 0
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/52",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/assembly",
+    "order": 1,
+    "tone": "note"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/52/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/52",
+    "order": 0,
+    "format": "plain",
+    "text": "For removal, withdraw all four screws before lifting the cover. The reference surfaces and removal order are defined in hardware.tsx."
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/assembly",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-4",
+    "order": 1,
+    "name": "assembly",
+    "number": "10",
+    "title": "Assembly Instructions",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_CH-NEMA17/named/page-4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "order": 3,
+    "name": "page-4"
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_CH-NEMA17/named/parts",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/bom",
+    "order": 0,
+    "name": "parts",
+    "number": "6",
+    "columns": [
+      "Reference designators",
+      "Part or value",
+      "Manufacturer part no.",
+      "LCSC",
+      "Qty",
+      "USD / board"
+    ],
+    "caption": "Component Cost per Board at Q100 (USD)",
+    "widths": [
+      28,
+      17,
+      24,
+      13,
+      6,
+      12
+    ],
+    "test_conditions": "Quantities are fitted per board. Each price is the billed line total divided by 100 boards. Select a part ID to open its catalog page.",
+    "notes": [
+      "U_ENCODER, C_ENCODER and C_ENCODER_BULK are omitted. R_ENC_SDA and R_ENC_SCL are fitted.",
+      "Totals use unrounded prices. RT1 and C_MOTOR_BULK link to JLCPCB. All other IDs link to LCSC."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 0,
+    "cells": [
+      "DRIVER",
+      "Dual H-bridge",
+      "SS8812T-ET-TP",
+      "C3010797",
+      1,
+      "0.3484"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 1,
+    "cells": [
+      "U1",
+      "USB-PD MCU",
+      "CH32X035G8R6",
+      "C49118551",
+      1,
+      "0.3289"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 2,
+    "cells": [
+      "BZ1",
+      "Piezo buzzer",
+      "FUET-1230",
+      "C391037",
+      1,
+      "0.2771"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 3,
+    "cells": [
+      "J_USB, J_MOTOR_USB",
+      "USB-C receptacle",
+      "TYPE-C 16PIN 2MD(073)",
+      "C2765186",
+      2,
+      "0.1232"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 4,
+    "cells": [
+      "J1",
+      "PH, 4-pin, 2 mm",
+      "BX-PH2.0-4PWT",
+      "C18077892",
+      1,
+      "0.0496"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 5,
+    "cells": [
+      "D_MOTOR_TVS",
+      "TVS diode",
+      "SMAJ22CA",
+      "C2842387",
+      1,
+      "0.0454"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/6",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 6,
+    "cells": [
+      "C_VSYS, C_VM1, C_VM2",
+      "1 µF, 50 V, 0603",
+      "HGC0603R5105K500NTHJ",
+      "C7472958",
+      3,
+      "0.0450"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/7",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 7,
+    "cells": [
+      "F_MOTOR_VBUS",
+      "3 A fuse",
+      "LTC1206-1300TS",
+      "C52988551",
+      1,
+      "0.0416"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/8",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 8,
+    "cells": [
+      "C_MOTOR_BULK",
+      "100 µF, 35 V",
+      "VT1V101M-CRE54",
+      "C19271225",
+      1,
+      "0.0414"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/9",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 9,
+    "cells": [
+      "U3",
+      "3.3 V LDO",
+      "HT7533-1",
+      "C347186",
+      1,
+      "0.0398"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/10",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 10,
+    "cells": [
+      "D_MOTOR_BLOCK",
+      "Schottky diode",
+      "SS34",
+      "C2891718",
+      1,
+      "0.0340"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/11",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 11,
+    "cells": [
+      "C_3V3",
+      "10 µF, 0603",
+      "HGC0603R5106K100NTHJ",
+      "C33546003",
+      1,
+      "0.0308"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/12",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 12,
+    "cells": [
+      "R_ISEN_A, R_ISEN_B",
+      "0.25 Ω, 1206",
+      "RL12FTNR250",
+      "C160921",
+      2,
+      "0.0290"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/13",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 13,
+    "cells": [
+      "D_VBUS, D_VM",
+      "Switching diode",
+      "1N4148W",
+      "C81598",
+      2,
+      "0.0248"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/14",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 14,
+    "cells": [
+      "C_VCP, C_VMA, C_VMB",
+      "100 nF, 50 V, 0402",
+      "CL05B104KB5NNNC",
+      "C960916",
+      3,
+      "0.0248"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/15",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 15,
+    "cells": [
+      "C_VDD1, C_RST, C_VREF_A, C_VREF_B, C_VBUS_SENSE, C_NTC",
+      "100 nF, 0402",
+      "CL05B104KO5NNNC",
+      "C1525",
+      6,
+      "0.0198"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/16",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 16,
+    "cells": [
+      "SW_BOOT",
+      "BOOT switch",
+      "TS-1187A-B-A-B",
+      "C318884",
+      1,
+      "0.0196"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/17",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 17,
+    "cells": [
+      "RT1",
+      "10 kΩ NTC",
+      "SDNT1005X103F3950FTF",
+      "C95939",
+      1,
+      "0.0125"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/18",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 18,
+    "cells": [
+      "C_CP, C_ADC_A, C_ADC_B",
+      "10 nF, 50 V, 0402",
+      "CL05B103KB5NNNC",
+      "C15195",
+      3,
+      "0.0105"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/19",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 19,
+    "cells": [
+      "C_VDD2, C_DRV_3V3",
+      "1 µF, 0402",
+      "CL05A105KA5NQNC",
+      "C52923",
+      2,
+      "0.0084"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/20",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 20,
+    "cells": [
+      "R_VREF_A_S, R_VREF_A_G, R_VREF_B_S, R_VREF_B_G, R_VBUS_BOT, R_NTC_PU",
+      "10 kΩ, 0402",
+      "0402WGF1002TCE",
+      "C25744",
+      6,
+      "0.0054"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/21",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 21,
+    "cells": [
+      "R_CC1, R_CC2, R_PD_CC1, R_PD_CC2, R_ENC_SDA, R_ENC_SCL",
+      "5.1 kΩ, 0402",
+      "0402WGF5101TCE",
+      "C25905",
+      6,
+      "0.0048"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/22",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 22,
+    "cells": [
+      "D_STATUS",
+      "RGB LED",
+      "NH-B1515RGBA-GF",
+      "C52212029",
+      1,
+      "0.0047"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/23",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 23,
+    "cells": [
+      "R_LED_R, R_LED_G, R_LED_B, R_BUZZ",
+      "330 Ω, 0402",
+      "0402WGF3300TCE",
+      "C25104",
+      4,
+      "0.0040"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/24",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 24,
+    "cells": [
+      "R_BOOT, R_ADC_A, R_ADC_B",
+      "1 kΩ, 0402",
+      "0402WGF1001TCE",
+      "C11702",
+      3,
+      "0.0030"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/25",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 25,
+    "cells": [
+      "R_DP_PD, R_VBUS_TOP",
+      "100 kΩ, 0402",
+      "0402WGF1003TCE",
+      "C25741",
+      2,
+      "0.0018"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/26",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 26,
+    "cells": [
+      "R_VCP",
+      "1 MΩ, 0402",
+      "0402WGF1004TCE",
+      "C26083",
+      1,
+      "0.0009"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/parts/row/27",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/parts",
+    "order": 27,
+    "cells": [
+      "Total",
+      "27 lines",
+      "",
+      "",
+      58,
+      "1.5793"
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/bom",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-5",
+    "order": 0,
+    "name": "bom",
+    "number": "11",
+    "title": "Bill of Materials",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_CH-NEMA17/named/page-5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "order": 4,
+    "name": "page-5"
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_CH-NEMA17/named/pricing",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/cost",
+    "order": 0,
+    "name": "pricing",
+    "number": "7",
+    "columns": [
+      "Category",
+      "Cost basis",
+      "USD / board"
+    ],
+    "caption": "Cost Summary per Board at Q100 (USD)",
+    "widths": [
+      21,
+      65,
+      14
+    ],
+    "test_conditions": "22 Dec 2026 estimate. Four-layer, 1.6 mm FR-4, lead-free HASL, one-sided Standard PCBA. US delivery model.",
+    "notes": [
+      "The motor, harness, USB cables, power supply and host are external to the unit.",
+      "Pricing uses PCB v0.6.3. Freight, duties and tax are estimates for the modeled US destination."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/pricing/row/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/pricing",
+    "order": 0,
+    "cells": [
+      "Fabrication",
+      "PCB 0.4705, finish 0.0530, file review 0.0105",
+      "0.5340"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/pricing/row/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/pricing",
+    "order": 1,
+    "cells": [
+      "Assembly",
+      "Setup 0.2556, stencil 0.0821, feeders 0.4131, SMT 0.3456, pack and review 0.0095",
+      "1.1059"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/pricing/row/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/pricing",
+    "order": 2,
+    "cells": [
+      "Components",
+      "27 billed lines from Table 6",
+      "1.5793"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/pricing/row/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/pricing",
+    "order": 3,
+    "cells": [
+      "Factory PCBA",
+      "Estimated range 3.00 to 3.45 per board",
+      "3.2192"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/pricing/row/4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/pricing",
+    "order": 4,
+    "cells": [
+      "Freight",
+      "DHL Express, 4.911 kg estimated packed weight for 100 boards",
+      "0.7873"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/pricing/row/5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/pricing",
+    "order": 5,
+    "cells": [
+      "Import and tax",
+      "Duty 1.1267, carrier fee 0.0752, sales tax 0.2777 at 8.625%",
+      "1.4796"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/pricing/row/6",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/pricing",
+    "order": 6,
+    "cells": [
+      "Delivered PCBA",
+      "Factory PCBA plus estimated freight, fees and taxes",
+      "5.4861"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/named/pricing/row/7",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/pricing",
+    "order": 7,
+    "cells": [
+      "Finished unit",
+      "Add cover, four screws, programming, assembly, test, yield loss and retail packing.",
+      "Unquoted"
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/cost",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-6",
+    "order": 0,
+    "name": "cost",
+    "number": "12",
+    "title": "Unit Cost",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/60",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/bringup",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/60/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/60",
+    "order": 0,
+    "format": "plain",
+    "text": "Hold "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/60/text/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/60",
+    "order": 1,
+    "format": "strong",
+    "text": "BOOT"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/60/text/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/60",
+    "order": 2,
+    "format": "plain",
+    "text": " while plugging the USB cable into "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/60/text/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/60",
+    "order": 3,
+    "format": "strong",
+    "text": "DATA"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/60/text/4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/60",
+    "order": 4,
+    "format": "plain",
+    "text": ", then release BOOT. Run "
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/60/text/5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/60",
+    "order": 5,
+    "format": "code",
+    "text": "wchisp flash nema17.bin"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/60/text/6",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/60",
+    "order": 6,
+    "format": "plain",
+    "text": "."
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/bringup",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-6",
+    "order": 1,
+    "name": "bringup",
+    "number": "13",
+    "title": "Bring-Up Procedure",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_CH-NEMA17/block/62",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/verification",
+    "order": 0,
+    "number": "8",
+    "columns": [
+      "Item",
+      "Evidence",
+      "Remaining qualification"
+    ],
+    "caption": "Verification Record",
+    "widths": [
+      17,
+      44,
+      39
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/62/row/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/62",
+    "order": 0,
+    "cells": [
+      "Power input",
+      "The PWR receptacle (C2765186) is listed at 5 V. Firmware requests 9 V for motor operation.",
+      "Documented 9 V capability for the fitted receptacle or a qualified replacement."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/62/row/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/62",
+    "order": 1,
+    "cells": [
+      "Phase current",
+      "The 396 mA target uses 0.495 V at VREF. The SS8812T specifies reduced accuracy below 1 V.",
+      "Winding current and temperature at the proposed load and duty cycle."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/62/row/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/62",
+    "order": 2,
+    "cells": [
+      "Mechanical fit",
+      "The CAD insertion path clears 58 component envelopes with 0.35 mm margin. The bulk capacitor has 0.50 mm nominal roof clearance.",
+      "Fit of the printed cover, fastener engagement, access to J1 and LED visibility."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/62/row/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/62",
+    "order": 3,
+    "cells": [
+      "Firmware",
+      "Native v0.5.0 host tests passed with simulated peripherals. The 20 powered fixture passes used v0.4.1.",
+      "Performance of the v0.5.0 build on qualified hardware under load."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/62/row/4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/62",
+    "order": 4,
+    "cells": [
+      "Motion",
+      "All 8 boards completed the v0.5.0 test routine. Rotation was observed on 7 boards. One observation is missing.",
+      "Rotation on the remaining board and measured shaft speed and torque."
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_CH-NEMA17/block/62/row/5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/62",
+    "order": 5,
+    "cells": [
+      "PCB release",
+      "The TSX rebuild preserves all 245 source connections. It has 126 vias compared with 127 in v0.6.3.",
+      "The published v0.6.3 layout is the source for the PCB model and estimate."
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/verification",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-6",
+    "order": 2,
+    "name": "verification",
+    "number": "14",
+    "title": "Verification and Qualification",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_links",
+    "datasheet_block_links_id": "datasheet_document_CH-NEMA17/block/64",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/references",
+    "order": 0
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 0,
+    "text": "PCB v0.6.3",
+    "href": "https://tscircuit.com/seveibar/nema17-usb-stepper?version=0.6.3#pcb"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 1,
+    "text": "Board TSX",
+    "href": "https://tscircuit.com/seveibar/nema17-usb-stepper?version=0.6.3#files"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/2",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 2,
+    "text": "Firmware v0.5.0",
+    "href": "https://github.com/tscircuit/motorcontrol/tree/12c9a993538d6410e79127e741e69366737ed338/firmware-c/nema17-ss8812t"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/3",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 3,
+    "text": "Serial protocol",
+    "href": "https://github.com/tscircuit/motorcontrol/blob/12c9a993538d6410e79127e741e69366737ed338/docs/protocol.md"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/4",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 4,
+    "text": "Variant 2 CAD",
+    "href": "https://github.com/tscircuit/motorcontrol/tree/4faa26c262b3920a778762b9b1a473bad579511e/mechanical/nema17-variant-2"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/5",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 5,
+    "text": "SS8812T, pp. 4, 10-12",
+    "href": "https://atta.szlcsc.com/upload/public/pdf/source/20220512/63C2AAFD199158A7C3A6952DFC99B1DC.pdf"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/6",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 6,
+    "text": "PWR listing",
+    "href": "https://jlcpcb.com/partdetail/ShouHan-TYPE_C_16PIN_2MD_073/C2765186"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/7",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 7,
+    "text": "Connector drawing",
+    "href": "https://www.hestore.eu/en/prod_getfile.php?id=17786#page=7"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/8",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 8,
+    "text": "TI DRV8825",
+    "href": "https://www.ti.com/lit/ds/symlink/drv8825.pdf"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/9",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 9,
+    "text": "RP2040 v1.0.58",
+    "href": "https://tscircuit.com/imrishabh18/rp2040-motor-controller?version=1.0.58#pcb"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/10",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 10,
+    "text": "Motorcontrol",
+    "href": "https://motorcontrol.tscircuit.com/"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/11",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 11,
+    "text": "JST PH",
+    "href": "https://www.jst.com/products/crimp-style-connectors-wire-to-board-type/ph-connector/"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/12",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 12,
+    "text": "Bulk capacitor",
+    "href": "https://jlcpcb.com/partdetail/RS-VT1V101MCRE54/C19271225"
+  },
+  {
+    "type": "datasheet_block_link",
+    "datasheet_block_link_id": "datasheet_document_CH-NEMA17/block/64/link/13",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/64",
+    "order": 13,
+    "text": "Estimator",
+    "href": "https://github.com/tscircuit/circuit-json-to-jlcpcb-quote"
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_CH-NEMA17/block/65",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/references",
+    "order": 1,
+    "tone": "note"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/65/text/0",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/65",
+    "order": 0,
+    "format": "strong",
+    "text": "Rev D, 23 Dec 2026."
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_CH-NEMA17/block/65/text/1",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/block/65",
+    "order": 1,
+    "format": "plain",
+    "text": " Removed the source listing and renumbered the sections and tables. The proposed design retains the CH32X035 and SS8812T. A repeat order depends on PWR qualification."
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_CH-NEMA17/named/references",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "parent_datasheet_block_id": "datasheet_document_CH-NEMA17/named/page-6",
+    "order": 3,
+    "name": "references",
+    "number": "15",
+    "title": "References and Revision History",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_CH-NEMA17/named/page-6",
+    "datasheet_document_id": "datasheet_document_CH-NEMA17",
+    "order": 5,
+    "name": "page-6"
+  }
+]

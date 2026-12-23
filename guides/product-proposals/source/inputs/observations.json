@@ -1,0 +1,58 @@
+[
+  {
+    "sample": 1,
+    "firmware": "0.5.0",
+    "flash": "verified",
+    "spin": "complete",
+    "observed": "turned"
+  },
+  {
+    "sample": 2,
+    "firmware": "0.5.0",
+    "flash": "verified",
+    "spin": "complete",
+    "observed": "turned"
+  },
+  {
+    "sample": 3,
+    "firmware": "0.5.0",
+    "flash": "verified",
+    "spin": "complete",
+    "observed": "turned"
+  },
+  {
+    "sample": 4,
+    "firmware": "0.5.0",
+    "flash": "verified",
+    "spin": "complete",
+    "observed": "turned"
+  },
+  {
+    "sample": 5,
+    "firmware": "0.5.0",
+    "flash": "verified",
+    "spin": "complete",
+    "observed": "turned"
+  },
+  {
+    "sample": 6,
+    "firmware": "0.5.0",
+    "flash": "verified",
+    "spin": "complete",
+    "observed": "turned"
+  },
+  {
+    "sample": 7,
+    "firmware": "0.5.0",
+    "flash": "verified",
+    "spin": "complete",
+    "observed": "turned"
+  },
+  {
+    "sample": 8,
+    "firmware": "0.5.0",
+    "flash": "verified",
+    "spin": "complete",
+    "observed": ""
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "name": "ch-nema17-product-proposal",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "tscircuit": "0.0.3386",
+    "@tscircuit/cli": "0.1.2516",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "playwright-core": "1.66.1",
+    "circuit-to-svg": "0.0.481",
+    "@tscircuit/props": "0.0.755"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/bun": "latest",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "check": "bun tools/quote.mjs && tsc --noEmit && tsci build product.circuit.tsx --disable-parts-engine --system-svgs && bun tools/verify.mjs && bun tools/system-print.mjs && bun tools/compose.tsx --verify",
+    "pdf": "bun tools/compose.tsx && node tools/print.mjs"
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "date": "2026-12-22",
+  "bom": [
+    {
+      "lcsc": "C3010797",
+      "name": "Dual H-bridge",
+      "mpn": "SS8812T-ET-TP",
+      "url": "https://www.lcsc.com/product-detail/C3010797.html",
+      "refs": [
+        "DRIVER"
+      ],
+      "qty": 1,
+      "cost": 0.3484
+    },
+    {
+      "lcsc": "C49118551",
+      "name": "USB-PD MCU",
+      "mpn": "CH32X035G8R6",
+      "url": "https://www.lcsc.com/product-detail/C49118551.html",
+      "refs": [
+        "U1"
+      ],
+      "qty": 1,
+      "cost": 0.3289
+    },
+    {
+      "lcsc": "C391037",
+      "name": "Piezo buzzer",
+      "mpn": "FUET-1230",
+      "url": "https://www.lcsc.com/product-detail/C391037.html",
+      "refs": [
+        "BZ1"
+      ],
+      "qty": 1,
+      "cost": 0.2771
+    },
+    {
+      "lcsc": "C2765186",
+      "name": "USB-C receptacle",
+      "mpn": "TYPE-C 16PIN 2MD(073)",
+      "url": "https://www.lcsc.com/product-detail/C2765186.html",
+      "refs": [
+        "J_USB",
+        "J_MOTOR_USB"
+      ],
+      "qty": 2,
+      "cost": 0.123216
+    },
+    {
+      "lcsc": "C18077892",
+      "name": "PH, 4-pin, 2 mm",
+      "mpn": "BX-PH2.0-4PWT",
+      "url": "https://www.lcsc.com/product-detail/C18077892.html",
+      "refs": [
+        "J1"
+      ],
+      "qty": 1,
+      "cost": 0.049608
+    },
+    {
+      "lcsc": "C2842387",
+      "name": "TVS diode",
+      "mpn": "SMAJ22CA",
+      "url": "https://www.lcsc.com/product-detail/C2842387.html",
+      "refs": [
+        "D_MOTOR_TVS"
+      ],
+      "qty": 1,
+      "cost": 0.045448
+    },
+    {
+      "lcsc": "C7472958",
+      "name": "1 µF, 50 V, 0603",
+      "mpn": "HGC0603R5105K500NTHJ",
+      "url": "https://www.lcsc.com/product-detail/C7472958.html",
+      "refs": [
+        "C_VSYS",
+        "C_VM1",
+        "C_VM2"
+      ],
+      "qty": 3,
+      "cost": 0.044981999999999994
+    },
+    {
+      "lcsc": "C52988551",
+      "name": "3 A fuse",
+      "mpn": "LTC1206-1300TS",
+      "url": "https://www.lcsc.com/product-detail/C52988551.html",
+      "refs": [
+        "F_MOTOR_VBUS"
+      ],
+      "qty": 1,
+      "cost": 0.0416
+    },
+    {
+      "lcsc": "C19271225",
+      "name": "100 µF, 35 V",
+      "mpn": "VT1V101M-CRE54",
+      "url": "https://jlcpcb.com/partdetail/RS-VT1V101MCRE54/C19271225",
+      "refs": [
+        "C_MOTOR_BULK"
+      ],
+      "qty": 1,
+      "cost": 0.041392000000000005
+    },
+    {
+      "lcsc": "C347186",
+      "name": "3.3 V LDO",
+      "mpn": "HT7533-1",
+      "url": "https://www.lcsc.com/product-detail/C347186.html",
+      "refs": [
+        "U3"
+      ],
+      "qty": 1,
+      "cost": 0.039832
+    },
+    {
+      "lcsc": "C2891718",
+      "name": "Schottky diode",
+      "mpn": "SS34",
+      "url": "https://www.lcsc.com/product-detail/C2891718.html",
+      "refs": [
+        "D_MOTOR_BLOCK"
+      ],
+      "qty": 1,
+      "cost": 0.034008
+    },
+    {
+      "lcsc": "C33546003",
+      "name": "10 µF, 0603",
+      "mpn": "HGC0603R5106K100NTHJ",
+      "url": "https://www.lcsc.com/product-detail/C33546003.html",
+      "refs": [
+        "C_3V3"
+      ],
+      "qty": 1,
+      "cost": 0.030846
+    },
+    {
+      "lcsc": "C160921",
+      "name": "0.25 Ω, 1206",
+      "mpn": "RL12FTNR250",
+      "url": "https://www.lcsc.com/product-detail/C160921.html",
+      "refs": [
+        "R_ISEN_A",
+        "R_ISEN_B"
+      ],
+      "qty": 2,
+      "cost": 0.029046
+    },
+    {
+      "lcsc": "C81598",
+      "name": "Switching diode",
+      "mpn": "1N4148W",
+      "url": "https://www.lcsc.com/product-detail/C81598.html",
+      "refs": [
+        "D_VBUS",
+        "D_VM"
+      ],
+      "qty": 2,
+      "cost": 0.0248
+    },
+    {
+      "lcsc": "C960916",
+      "name": "100 nF, 50 V, 0402",
+      "mpn": "CL05B104KB5NNNC",
+      "url": "https://www.lcsc.com/product-detail/C960916.html",
+      "refs": [
+        "C_VCP",
+        "C_VMA",
+        "C_VMB"
+      ],
+      "qty": 3,
+      "cost": 0.024785999999999996
+    },
+    {
+      "lcsc": "C1525",
+      "name": "100 nF, 0402",
+      "mpn": "CL05B104KO5NNNC",
+      "url": "https://www.lcsc.com/product-detail/C1525.html",
+      "refs": [
+        "C_VDD1",
+        "C_RST",
+        "C_VREF_A",
+        "C_VREF_B",
+        "C_VBUS_SENSE",
+        "C_NTC"
+      ],
+      "qty": 6,
+      "cost": 0.019799999999999998
+    },
+    {
+      "lcsc": "C318884",
+      "name": "BOOT switch",
+      "mpn": "TS-1187A-B-A-B",
+      "url": "https://www.lcsc.com/product-detail/C318884.html",
+      "refs": [
+        "SW_BOOT"
+      ],
+      "qty": 1,
+      "cost": 0.0196
+    },
+    {
+      "lcsc": "C95939",
+      "name": "10 kΩ NTC",
+      "mpn": "SDNT1005X103F3950FTF",
+      "url": "https://jlcpcb.com/partdetail/Sunlord-SDNT1005X103F3950FTF/C95939",
+      "refs": [
+        "RT1"
+      ],
+      "qty": 1,
+      "cost": 0.012507999999999998
+    },
+    {
+      "lcsc": "C15195",
+      "name": "10 nF, 50 V, 0402",
+      "mpn": "CL05B103KB5NNNC",
+      "url": "https://www.lcsc.com/product-detail/C15195.html",
+      "refs": [
+        "C_CP",
+        "C_ADC_A",
+        "C_ADC_B"
+      ],
+      "qty": 3,
+      "cost": 0.0105
+    },
+    {
+      "lcsc": "C52923",
+      "name": "1 µF, 0402",
+      "mpn": "CL05A105KA5NQNC",
+      "url": "https://www.lcsc.com/product-detail/C52923.html",
+      "refs": [
+        "C_VDD2",
+        "C_DRV_3V3"
+      ],
+      "qty": 2,
+      "cost": 0.0084
+    },
+    {
+      "lcsc": "C25744",
+      "name": "10 kΩ, 0402",
+      "mpn": "0402WGF1002TCE",
+      "url": "https://www.lcsc.com/product-detail/C25744.html",
+      "refs": [
+        "R_VREF_A_S",
+        "R_VREF_A_G",
+        "R_VREF_B_S",
+        "R_VREF_B_G",
+        "R_VBUS_BOT",
+        "R_NTC_PU"
+      ],
+      "qty": 6,
+      "cost": 0.0054
+    },
+    {
+      "lcsc": "C25905",
+      "name": "5.1 kΩ, 0402",
+      "mpn": "0402WGF5101TCE",
+      "url": "https://www.lcsc.com/product-detail/C25905.html",
+      "refs": [
+        "R_CC1",
+        "R_CC2",
+        "R_PD_CC1",
+        "R_PD_CC2",
+        "R_ENC_SDA",
+        "R_ENC_SCL"
+      ],
+      "qty": 6,
+      "cost": 0.0048000000000000004
+    },
+    {
+      "lcsc": "C52212029",
+      "name": "RGB LED",
+      "mpn": "NH-B1515RGBA-GF",
+      "url": "https://www.lcsc.com/product-detail/C52212029.html",
+      "refs": [
+        "D_STATUS"
+      ],
+      "qty": 1,
+      "cost": 0.004664000000000001
+    },
+    {
+      "lcsc": "C25104",
+      "name": "330 Ω, 0402",
+      "mpn": "0402WGF3300TCE",
+      "url": "https://www.lcsc.com/product-detail/C25104.html",
+      "refs": [
+        "R_LED_R",
+        "R_LED_G",
+        "R_LED_B",
+        "R_BUZZ"
+      ],
+      "qty": 4,
+      "cost": 0.004
+    },
+    {
+      "lcsc": "C11702",
+      "name": "1 kΩ, 0402",
+      "mpn": "0402WGF1001TCE",
+      "url": "https://www.lcsc.com/product-detail/C11702.html",
+      "refs": [
+        "R_BOOT",
+        "R_ADC_A",
+        "R_ADC_B"
+      ],
+      "qty": 3,
+      "cost": 0.003
+    },
+    {
+      "lcsc": "C25741",
+      "name": "100 kΩ, 0402",
+      "mpn": "0402WGF1003TCE",
+      "url": "https://www.lcsc.com/product-detail/C25741.html",
+      "refs": [
+        "R_DP_PD",
+        "R_VBUS_TOP"
+      ],
+      "qty": 2,
+      "cost": 0.0018
+    },
+    {
+      "lcsc": "C26083",
+      "name": "1 MΩ, 0402",
+      "mpn": "0402WGF1004TCE",
+      "url": "https://www.lcsc.com/product-detail/C26083.html",
+      "refs": [
+        "R_VCP"
+      ],
+      "qty": 1,
+      "cost": 0.0009
+    }
+  ],
+  "summary": {
+    "fabrication": 0.534,
+    "assembly": 1.1059,
+    "parts": 1.5793000000000001,
+    "shipping": 0.7873,
+    "import_taxes": 1.1267,
+    "disbursement_fee": 0.07519999999999999,
+    "sales_tax": 0.2777
+  },
+  "fees": {
+    "pcb_base": 0.4705,
+    "lead_free_hasl": 0.053,
+    "confirm_production_file": 0.0105,
+    "setup": 0.2556,
+    "stencil": 0.0821,
+    "feeder_loading": 0.4131,
+    "packaging": 0.005,
+    "smt_placement": 0.3456,
+    "confirm_parts_placement": 0.0045000000000000005,
+    "components": 1.5793000000000001
+  },
+  "factory": 3.2192000000000003,
+  "low": 2.9989999999999997,
+  "high": 3.4477999999999995,
+  "delivered": 5.4861,
+  "drv": 1.6588,
+  "ss": 0.3484
+}

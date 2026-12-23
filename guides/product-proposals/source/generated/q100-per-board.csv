@@ -1,0 +1,28 @@
+LCSC,Part page,Manufacturer part number,Item,Refs,Fitted per board,USD per board at Q100
+C3010797,https://www.lcsc.com/product-detail/C3010797.html,SS8812T-ET-TP,"Dual H-bridge",DRIVER,1,0.348400
+C49118551,https://www.lcsc.com/product-detail/C49118551.html,CH32X035G8R6,"USB-PD MCU",U1,1,0.328900
+C391037,https://www.lcsc.com/product-detail/C391037.html,FUET-1230,"Piezo buzzer",BZ1,1,0.277100
+C2765186,https://www.lcsc.com/product-detail/C2765186.html,TYPE-C 16PIN 2MD(073),"USB-C receptacle",J_USB J_MOTOR_USB,2,0.123216
+C18077892,https://www.lcsc.com/product-detail/C18077892.html,BX-PH2.0-4PWT,"PH, 4-pin, 2 mm",J1,1,0.049608
+C2842387,https://www.lcsc.com/product-detail/C2842387.html,SMAJ22CA,"TVS diode",D_MOTOR_TVS,1,0.045448
+C7472958,https://www.lcsc.com/product-detail/C7472958.html,HGC0603R5105K500NTHJ,"1 µF, 50 V, 0603",C_VSYS C_VM1 C_VM2,3,0.044982
+C52988551,https://www.lcsc.com/product-detail/C52988551.html,LTC1206-1300TS,"3 A fuse",F_MOTOR_VBUS,1,0.041600
+C19271225,https://jlcpcb.com/partdetail/RS-VT1V101MCRE54/C19271225,VT1V101M-CRE54,"100 µF, 35 V",C_MOTOR_BULK,1,0.041392
+C347186,https://www.lcsc.com/product-detail/C347186.html,HT7533-1,"3.3 V LDO",U3,1,0.039832
+C2891718,https://www.lcsc.com/product-detail/C2891718.html,SS34,"Schottky diode",D_MOTOR_BLOCK,1,0.034008
+C33546003,https://www.lcsc.com/product-detail/C33546003.html,HGC0603R5106K100NTHJ,"10 µF, 0603",C_3V3,1,0.030846
+C160921,https://www.lcsc.com/product-detail/C160921.html,RL12FTNR250,"0.25 Ω, 1206",R_ISEN_A R_ISEN_B,2,0.029046
+C81598,https://www.lcsc.com/product-detail/C81598.html,1N4148W,"Switching diode",D_VBUS D_VM,2,0.024800
+C960916,https://www.lcsc.com/product-detail/C960916.html,CL05B104KB5NNNC,"100 nF, 50 V, 0402",C_VCP C_VMA C_VMB,3,0.024786
+C1525,https://www.lcsc.com/product-detail/C1525.html,CL05B104KO5NNNC,"100 nF, 0402",C_VDD1 C_RST C_VREF_A C_VREF_B C_VBUS_SENSE C_NTC,6,0.019800
+C318884,https://www.lcsc.com/product-detail/C318884.html,TS-1187A-B-A-B,"BOOT switch",SW_BOOT,1,0.019600
+C95939,https://jlcpcb.com/partdetail/Sunlord-SDNT1005X103F3950FTF/C95939,SDNT1005X103F3950FTF,"10 kΩ NTC",RT1,1,0.012508
+C15195,https://www.lcsc.com/product-detail/C15195.html,CL05B103KB5NNNC,"10 nF, 50 V, 0402",C_CP C_ADC_A C_ADC_B,3,0.010500
+C52923,https://www.lcsc.com/product-detail/C52923.html,CL05A105KA5NQNC,"1 µF, 0402",C_VDD2 C_DRV_3V3,2,0.008400
+C25744,https://www.lcsc.com/product-detail/C25744.html,0402WGF1002TCE,"10 kΩ, 0402",R_VREF_A_S R_VREF_A_G R_VREF_B_S R_VREF_B_G R_VBUS_BOT R_NTC_PU,6,0.005400
+C25905,https://www.lcsc.com/product-detail/C25905.html,0402WGF5101TCE,"5.1 kΩ, 0402",R_CC1 R_CC2 R_PD_CC1 R_PD_CC2 R_ENC_SDA R_ENC_SCL,6,0.004800
+C52212029,https://www.lcsc.com/product-detail/C52212029.html,NH-B1515RGBA-GF,"RGB LED",D_STATUS,1,0.004664
+C25104,https://www.lcsc.com/product-detail/C25104.html,0402WGF3300TCE,"330 Ω, 0402",R_LED_R R_LED_G R_LED_B R_BUZZ,4,0.004000
+C11702,https://www.lcsc.com/product-detail/C11702.html,0402WGF1001TCE,"1 kΩ, 0402",R_BOOT R_ADC_A R_ADC_B,3,0.003000
+C25741,https://www.lcsc.com/product-detail/C25741.html,0402WGF1003TCE,"100 kΩ, 0402",R_DP_PD R_VBUS_TOP,2,0.001800
+C26083,https://www.lcsc.com/product-detail/C26083.html,0402WGF1004TCE,"1 MΩ, 0402",R_VCP,1,0.000900

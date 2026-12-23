@@ -1,0 +1,10 @@
+# Preserve the exact inputs and CAD exports in the downloadable kit.
+source/inputs/** -text
+source/inputs/fixture-history.csv whitespace=cr-at-eol
+source/inputs/board.circuit.json linguist-generated=true -diff
+source/assets/*.step binary linguist-generated=true
+source/board/imports/** linguist-generated=true -whitespace
+source/dist/** linguist-generated=true
+source/dist/product/circuit.json -diff
+source/generated/** linguist-generated=true
+source/*.html linguist-generated=true -diff

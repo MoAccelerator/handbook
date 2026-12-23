@@ -1,0 +1,784 @@
+[
+  {
+    "type": "source_project_metadata",
+    "source_project_metadata_id": "source_project_metadata_0",
+    "software_used_string": "@tscircuit/core@0.0.2554"
+  },
+  {
+    "type": "datasheet_document",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "part": "PART-ID",
+    "title": "Product name",
+    "revision": "A",
+    "date": "2026-12-23",
+    "author": "tscircuit",
+    "logo_src": "assets/wordmark.svg",
+    "logo_alt": "tscircuit",
+    "paper_size": "letter",
+    "section_numbering": "decimal"
+  },
+  {
+    "type": "datasheet_block_list",
+    "datasheet_block_list_id": "datasheet_document_PART-ID/block/5",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/features",
+    "order": 0,
+    "ordered": false
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_PART-ID/block/5/item/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/5",
+    "order": 0,
+    "text": "[Supported function with quantitative limit]",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_PART-ID/block/5/item/1",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/5",
+    "order": 1,
+    "text": "[Supported modes]",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/features",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/3",
+    "order": 0,
+    "name": "features",
+    "number": "1",
+    "title": "Features",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_list",
+    "datasheet_block_list_id": "datasheet_document_PART-ID/block/7",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/applications",
+    "order": 0,
+    "ordered": false
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_PART-ID/block/7/item/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/7",
+    "order": 0,
+    "text": "[Use, environment and load]",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/applications",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/3",
+    "order": 1,
+    "name": "applications",
+    "number": "2",
+    "title": "Applications",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_group",
+    "datasheet_block_group_id": "datasheet_document_PART-ID/block/3",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/2",
+    "order": 0
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PART-ID/block/10",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/description",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PART-ID/block/10/text/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/10",
+    "order": 0,
+    "format": "plain",
+    "text": "[Describe the product, the user and all external equipment.]"
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_PART-ID/block/11",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/description",
+    "order": 1,
+    "number": "1",
+    "columns": [
+      "Item",
+      "Configuration"
+    ],
+    "caption": "Product Information"
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/11/row/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/11",
+    "order": 0,
+    "cells": [
+      "Model",
+      "[Identifier]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/11/row/1",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/11",
+    "order": 1,
+    "cells": [
+      "Board",
+      "[Package and version]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/11/row/2",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/11",
+    "order": 2,
+    "cells": [
+      "Firmware",
+      "[Commit]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/11/row/3",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/11",
+    "order": 3,
+    "cells": [
+      "Housing",
+      "[Revision]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/11/row/4",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/11",
+    "order": 4,
+    "cells": [
+      "Included items",
+      "[Names and counts]"
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/description",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/8",
+    "order": 0,
+    "name": "description",
+    "number": "3",
+    "title": "Description",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_group",
+    "datasheet_block_group_id": "datasheet_document_PART-ID/block/8",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/2",
+    "order": 1
+  },
+  {
+    "type": "datasheet_block_columns",
+    "datasheet_block_columns_id": "datasheet_document_PART-ID/block/2",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-1",
+    "order": 0
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PART-ID/block/13",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/architecture",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PART-ID/block/13/text/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/13",
+    "order": 0,
+    "format": "plain",
+    "text": "[Insert the system diagram compiled from systemblock.page and label signal direction and power paths.]"
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/architecture",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-1",
+    "order": 1,
+    "name": "architecture",
+    "number": "4",
+    "title": "Functional Block Diagram",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_PART-ID/named/page-1",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "order": 0,
+    "name": "page-1"
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_PART-ID/block/16",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/interfaces",
+    "order": 0,
+    "number": "2",
+    "columns": [
+      "Ref / pin",
+      "Signal",
+      "Direction",
+      "Function and mating part"
+    ],
+    "caption": "Terminal Functions"
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/16/row/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/16",
+    "order": 0,
+    "cells": [
+      "[ID]",
+      "[Net]",
+      "[In/out]",
+      "[Function]"
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/interfaces",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-2",
+    "order": 0,
+    "name": "interfaces",
+    "number": "5",
+    "title": "Pin Configuration and Functions",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_PART-ID/block/18",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/specifications",
+    "order": 0,
+    "number": "3",
+    "columns": [
+      "Parameter",
+      "Conditions",
+      "Min",
+      "Typ",
+      "Max",
+      "Unit"
+    ],
+    "caption": "Electrical Characteristics"
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/18/row/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/18",
+    "order": 0,
+    "cells": [
+      "[Limit]",
+      "[Conditions and evidence]",
+      "",
+      "",
+      "",
+      "[Unit]"
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/specifications",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-2",
+    "order": 1,
+    "name": "specifications",
+    "number": "6",
+    "title": "Specifications",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_PART-ID/named/page-2",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "order": 1,
+    "name": "page-2"
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PART-ID/block/21",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/operation",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PART-ID/block/21/text/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/21",
+    "order": 0,
+    "format": "plain",
+    "text": "[Describe operational states, controls, power paths, protection, governing equations and how to recover.]"
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/operation",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-3",
+    "order": 0,
+    "name": "operation",
+    "number": "7",
+    "title": "Functional Description",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_PART-ID/block/23",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/tradeoffs",
+    "order": 0,
+    "number": "4",
+    "columns": [
+      "Choice",
+      "Baseline",
+      "Proposal",
+      "USD change / board",
+      "Consequence and check"
+    ],
+    "caption": "Options at Q100"
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/23/row/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/23",
+    "order": 0,
+    "cells": [
+      "[Change]",
+      "[Old]",
+      "[New]",
+      "[Delta]",
+      "[Tradeoff]"
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/tradeoffs",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-3",
+    "order": 1,
+    "name": "tradeoffs",
+    "number": "8",
+    "title": "Design Tradeoffs",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_PART-ID/named/page-3",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "order": 2,
+    "name": "page-3"
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PART-ID/block/26",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/mechanical",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PART-ID/block/26/text/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/26",
+    "order": 0,
+    "format": "plain",
+    "text": "[Insert installed, exploded and section drawings. Give dimensions, fit, hardware, material and tolerance.]"
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/mechanical",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-4",
+    "order": 0,
+    "name": "mechanical",
+    "number": "9",
+    "title": "Mechanical Data",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_list",
+    "datasheet_block_list_id": "datasheet_document_PART-ID/block/28",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/assembly",
+    "order": 0,
+    "ordered": true
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_PART-ID/block/28/item/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/28",
+    "order": 0,
+    "text": "[Assembly datum and orientation]",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_PART-ID/block/28/item/1",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/28",
+    "order": 1,
+    "text": "[Install each part, identify its mating face]",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_list_item",
+    "datasheet_block_list_item_id": "datasheet_document_PART-ID/block/28/item/2",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/28",
+    "order": 2,
+    "text": "[Fastener direction, engagement and tool access]",
+    "level": 0
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/assembly",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-4",
+    "order": 1,
+    "name": "assembly",
+    "number": "10",
+    "title": "Assembly Instructions",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_PART-ID/named/page-4",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "order": 3,
+    "name": "page-4"
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_PART-ID/named/parts",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/bom",
+    "order": 0,
+    "name": "parts",
+    "number": "5",
+    "columns": [
+      "Refs",
+      "Part or value",
+      "Manufacturer part no.",
+      "LCSC",
+      "Qty",
+      "USD / board"
+    ],
+    "caption": "Billed Components per Board at Q100"
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/named/parts/row/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/parts",
+    "order": 0,
+    "cells": [
+      "[Refs]",
+      "[Value]",
+      "[MPN]",
+      "[ID]",
+      "[Qty]",
+      "[Billed cost / 100]"
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/bom",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-5",
+    "order": 0,
+    "name": "bom",
+    "number": "11",
+    "title": "Bill of Materials",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_PART-ID/named/page-5",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "order": 4,
+    "name": "page-5"
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_PART-ID/block/34",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/cost",
+    "order": 0,
+    "number": "6",
+    "columns": [
+      "Category",
+      "Basis",
+      "USD per board or unit"
+    ],
+    "caption": "Unit Cost at Q100"
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/34/row/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/34",
+    "order": 0,
+    "cells": [
+      "Fabrication",
+      "[Source and allocation]",
+      "[Value or open]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/34/row/1",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/34",
+    "order": 1,
+    "cells": [
+      "Assembly",
+      "[Source and allocation]",
+      "[Value or open]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/34/row/2",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/34",
+    "order": 2,
+    "cells": [
+      "Parts",
+      "[Source and allocation]",
+      "[Value or open]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/34/row/3",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/34",
+    "order": 3,
+    "cells": [
+      "Factory PCBA",
+      "[Source and allocation]",
+      "[Value or open]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/34/row/4",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/34",
+    "order": 4,
+    "cells": [
+      "Freight, import, tax",
+      "[Source and allocation]",
+      "[Value or open]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/34/row/5",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/34",
+    "order": 5,
+    "cells": [
+      "Delivered PCBA",
+      "[Source and allocation]",
+      "[Value or open]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/34/row/6",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/34",
+    "order": 6,
+    "cells": [
+      "Hardware and harness",
+      "[Source and allocation]",
+      "[Value or open]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/34/row/7",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/34",
+    "order": 7,
+    "cells": [
+      "Labor, test, yield, packing",
+      "[Source and allocation]",
+      "[Value or open]"
+    ]
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/34/row/8",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/34",
+    "order": 8,
+    "cells": [
+      "Finished unit",
+      "[Source and allocation]",
+      "[Value or open]"
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/cost",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-6",
+    "order": 0,
+    "name": "cost",
+    "number": "12",
+    "title": "Unit Cost",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PART-ID/block/36",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/bringup",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PART-ID/block/36/text/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/36",
+    "order": 0,
+    "format": "plain",
+    "text": "[Enter the bootloader using the device-specific port and button sequence. Include the flash command only if required.]"
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/bringup",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-6",
+    "order": 1,
+    "name": "bringup",
+    "number": "13",
+    "title": "Bring-Up Procedure",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_table",
+    "datasheet_block_table_id": "datasheet_document_PART-ID/block/38",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/verification",
+    "order": 0,
+    "number": "7",
+    "columns": [
+      "Test",
+      "Revision and sample",
+      "Result",
+      "Remaining qualification"
+    ],
+    "caption": "Evidence"
+  },
+  {
+    "type": "datasheet_block_table_row",
+    "datasheet_block_table_row_id": "datasheet_document_PART-ID/block/38/row/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/38",
+    "order": 0,
+    "cells": [
+      "[Method]",
+      "[Setup, count]",
+      "[Measurement]",
+      "[Required evidence]"
+    ]
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/verification",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-6",
+    "order": 2,
+    "name": "verification",
+    "number": "14",
+    "title": "Verification and Qualification",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_paragraph",
+    "datasheet_block_paragraph_id": "datasheet_document_PART-ID/block/40",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/references",
+    "order": 0,
+    "tone": "body"
+  },
+  {
+    "type": "datasheet_block_text_run",
+    "datasheet_block_text_run_id": "datasheet_document_PART-ID/block/40/text/0",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/block/40",
+    "order": 0,
+    "format": "plain",
+    "text": "[Link the sources, date, revision changes and action requested.]"
+  },
+  {
+    "type": "datasheet_block_section",
+    "datasheet_block_section_id": "datasheet_document_PART-ID/named/references",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "parent_datasheet_block_id": "datasheet_document_PART-ID/named/page-6",
+    "order": 3,
+    "name": "references",
+    "number": "15",
+    "title": "References and Revision History",
+    "start": "flow",
+    "level": 1
+  },
+  {
+    "type": "datasheet_block_page",
+    "datasheet_block_page_id": "datasheet_document_PART-ID/named/page-6",
+    "datasheet_document_id": "datasheet_document_PART-ID",
+    "order": 5,
+    "name": "page-6"
+  }
+]

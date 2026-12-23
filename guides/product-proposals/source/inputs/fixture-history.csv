@@ -1,0 +1,25 @@
+firmware,log,rpm,task,start_s,resolution,direction,full_steps_requested,jog_duration_s,full_step_delta,elapsed_s,stop_reason,outcome,min_V,max_V,peak_temp_C,max_gap_us,max_report_us_since_boot,supervision_trips_since_boot
+0.4.0,first.log,30,finite,0.28,full,1,50.0,,8.25,0.277,Motion supervision lost,FAIL,9.05,9.07,20.86,,,
+0.4.0,polls.log,60,finite,0.287,full,-1,65.0,,-2.0,0.134,Motion supervision lost,FAIL,9.02,9.06,20.89,,,
+0.4.0,polls.log,30,finite,0.537,full,1,65.0,,3.75,0.208,Motion supervision lost,FAIL,9.03,9.05,20.89,,,
+0.4.0,polls.log,60,finite,0.866,full,-1,65.0,,-15.75,0.283,Motion supervision lost,FAIL,9.04,9.06,20.89,,,
+0.4.1,retest.log,30,finite,0.091,full,1,50.0,,50.0,0.895,Step move complete,PASS,9.03,9.05,20.63,2098,2012,0
+0.4.1,retest.log,60,finite,1.159,full,-1,65.0,,-65.0,0.735,Step move complete,PASS,9.01,9.07,20.63,3045,2017,0
+0.4.1,retest.log,30,finite,2.065,full,1,65.0,,65.0,1.034,Step move complete,PASS,9.03,9.06,20.78,3061,2017,0
+0.4.1,retest.log,60,finite,3.306,full,-1,65.0,,-65.0,0.717,Step move complete,PASS,9.03,9.05,20.8,2096,2017,0
+0.4.1,sweep.log,120,finite,0.038,full,1,200.0,,200.0,0.917,Step move complete,PASS,9.0,9.05,20.93,3091,2119,0
+0.4.1,sweep.log,120,finite,1.13,full,-1,200.0,,-200.0,0.929,Step move complete,PASS,9.01,9.06,21.0,3056,2137,0
+0.4.1,sweep.log,300,finite,2.23,full,1,550.0,,550.0,0.975,Step move complete,PASS,8.99,9.05,21.06,3124,2138,0
+0.4.1,sweep.log,300,finite,3.38,full,-1,550.0,,-550.0,0.989,Step move complete,PASS,8.98,9.05,21.08,3110,2138,0
+0.4.1,sweep.log,500,finite,4.545,full,1,1250.0,,1250.0,1.19,Step move complete,PASS,8.98,9.07,21.17,3125,2138,0
+0.4.1,sweep.log,500,finite,5.915,full,-1,1250.0,,-1250.0,1.2,Step move complete,PASS,8.98,9.06,21.26,3085,2138,0
+0.4.1,sweep.log,800,finite,7.301,full,1,2900.0,,2900.0,1.788,Step move complete,PASS,8.98,9.07,21.34,3300,2171,0
+0.4.1,sweep.log,800,finite,9.26,full,-1,2900.0,,-2900.0,1.801,Step move complete,PASS,8.98,9.06,21.43,3212,2175,0
+0.4.1,jog.log,30,jog,0.04,quarter,1,,1.85,184.75,2.249,Jog release complete,PASS,8.99,9.06,21.45,3068,2175,0
+0.4.1,jog.log,60,jog,2.464,half,-1,,1.75,-350.5,2.179,Jog release complete,PASS,9.0,9.06,21.5,3081,2175,0
+0.4.1,jog.log,800,jog,4.845,full,1,,1.52,4009.5,2.205,Jog release complete,PASS,8.98,9.05,21.6,3258,2175,0
+0.4.1,jog.log,800,jog,7.234,full,-1,,1.52,-4007.0,2.207,Jog release complete,PASS,8.98,9.05,21.76,3272,2175,0
+0.4.1,cadence.log,1,jog,0.039,full,1,,2.05,7.0,2.136,Jog release complete,PASS,9.02,9.08,21.19,2109,2175,0
+0.4.1,cadence.log,30,jog,2.346,full,-1,,2.1,-215.75,2.561,Jog release complete,PASS,9.01,9.07,21.32,2644,2175,0
+0.4.1,cadence.log,800,jog,5.08,half,-1,,1.95,-5287.75,3.343,Jog release complete,PASS,8.98,9.05,21.6,2815,2175,0
+0.4.1,cadence.log,800,jog,8.595,quarter,1,,3.25,8618.25,5.932,Jog release complete,PASS,8.99,9.07,21.95,2851,2175,0
